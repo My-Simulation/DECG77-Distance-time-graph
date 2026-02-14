@@ -1,0 +1,1193 @@
+{
+  "Items": [
+    {
+    "index": 1,
+    "title": "title",
+    "english": "<b>Introduction </b> ",
+    "hindi": "इंटरैक्टिव घड़ी का खेल",
+    "marathi": "इंटरॅक्टिव घड्याळ खेळ",
+    "telugu": "ఇంటరాక్టివ్ క్లాక్ గేమ్",
+    "gujarati": "<b>પરિચય</b>"
+  },
+    {
+        "index": 2,
+        "title": "rotateTitle",
+        "english": "Imagine you're watching a race—but instead of cheering from the sidelines, you're tracking every move on paper.<br><br>Can a simple line reveal how fast someone ran or when they stopped to catch their breath?",
+        "hindi": "कृपया अपना डिवाइस घुमाएँ",
+        "marathi": "कृपया आपले डिव्हाइस फिरवा",
+        "telugu": "దయచేసి మీ పరికరాన్ని తిప్పండి",
+        "gujarati": "કલ્પના કરો કે તમે એક રેસ જોઈ રહ્યા છો—પરંતુ માત્ર બહારથી પ્રોત્સાહન આપવાને બદલે, તમે તેની દરેક ગતિને કાગળ પર નોંધી રહ્યા છો.<br><br>શું એક સાદી રેખા એ જણાવી શકે છે કે કોઈ કેટલી ઝડપથી દોડયું અથવા તેઓ શ્વાસ લેવા માટે ક્યારે રોકાયા? "
+    },
+    {
+        "index": 3,
+        "title": "rotateMessage",
+        "english": "Can a simple line reveal how fast someone ran or when they stopped to catch their breath?",
+        "hindi": "यह गतिविधि लैंडस्केप मोड में सबसे अच्छी तरह अनुभव की जाती है।",
+        "marathi": "ही क्रियाकलाप लँडस्केप मोडमध्ये सर्वोत्तम अनुभवली जाते.",
+        "telugu": "ఈ కార్యాచరణ ల్యాండ్‌స్కేప్ మోడ్‌లో ఉత్తమంగా అనుభవించబడుతుంది.",
+        "gujarati": "શું એક સાદી રેખા એ જણાવી શકે છે કે કોઈ કેટલી ઝડપથી દોડયું અથવા તેઓ શ્વાસ લેવા માટે ક્યારે રોકાયા?"
+    },
+    {
+        "index": 4,
+        "title": "loadingMessage",
+        "english": "Click next to find out.",
+        "hindi": "",
+        "marathi": "गेम लोड होत आहे...",
+        "telugu": "గేమ్ లోడ్ అవుతోంది...",
+        "gujarati": "જાણવા માટે આગલું પર ક્લિક કરો."
+       
+    },
+    {
+        "index": 5,
+        "title": "closeGameTitle",
+        "english": "● <indent=2em>Graphs help us show data in a simple visual form. A <b>distance-time graph</b> is a pictorial representation of motion of an object.</indent=2em><br>● <indent=2em>It shows <b>distance covered</b> by an object <b>with respect to time.</b></indent=2em><br>● <indent=2em>Time is shown on the x-axis and distance on the y-axis, starting from the origin (O).</indent=2em><br>● <indent=2em>We choose a suitable scale so that all values fit neatly on the graph.</indent=2em><br>● <indent=2em>Each pair of distance and time values is plotted as a point, and the points are joined to show the object’s motion.</indent=2em><br>● <indent=2em>The <b>steepness (slope) </b>of the graph tells us the speed of the object.</indent=2em>",
+        "hindi": "गेम बंद करें",
+        "marathi": "खेळ बंद करा",
+        "telugu": "గేమ్ మూసివేయండి",
+        "gujarati": "● <indent=2em>આલેખ આપણને માહિતીને સરળ દ્રશ્ય સ્વરુપ દશાવવામાં મદદ કરે છે. <b>અંતર-સમયનો આલેખ</b> એ પદાર્થની ગતિની ચિત્રાત્મક રજૂઆત છે.</indent=2em><br>● <indent=2em>તે પદાર્થ દ્વારા સમયની સાપેક્ષમાં કાપેલું અંતર દશાવે છે.</indent=2em><br>● <indent=2em>ઊગમ િબંદુ (O) થી શરૂ કરીને, સમયને x-અક્ષ પર અને અંતરને y-અક્ષ પર દશાવવામાં આવે છે.</indent=2em><br>● <indent=2em>આપણે એક યોગ્ય પ્રમાણમાપ પસંદ કરીએ છીએ જેથી બધી કિંમતો આલેખ પર વ્યવસ્થિત રીતે સમાઈ શકે.</indent=2em><br>● <indent=2em>અંતર અને સમયની દરેક જોડને  બિંદુ તરીકે આલેખવામાં આવે છે, અને પદાર્થની ગતિ દશાવવા માટે આ  બિંદુઓને જોડવામાં આવે છે.</indent=2em><br>● <indent=2em>આલેખની તીવ્રતા અથવા ઢાળ આપણને પદાર્થની ઝડપ વિશે જણાવે છે.</indent=2em>"
+    },
+  {
+    "index": 6,
+    "title": "resetGameTitle",
+    "english": "Click on the bottom left corner of your screen",
+    "hindi": "गेम रीसेट करें",
+    "marathi": "खेळ रीसेट करा",
+    "telugu": "గేమ్ రీసెట్ చేయండి",
+    "gujarati": "તમારી સ્ક્રીનની નીચેના ડાબા ખૂણા પર ક્લિક કરો."
+  },
+  {
+    "index": 7,
+    "title": "setClockTo",
+    "english": "X-Axis",
+    "hindi": "घड़ी को इस पर सेट करें:",
+    "marathi": "घड्याळ येथे सेट करा:",
+    "telugu": "గడియారాన్ని దీనికి సెట్ చేయండి:",
+    "gujarati": "X-અક્ષ"
+  },
+  {
+    "index": 8,
+    "title": "howToPlayTitle",
+    "english": "Y-Axis",
+    "hindi": "कैसे खेलें",
+    "marathi": "कसे खेळायचे",
+    "telugu": "ఎలా ఆడాలి",
+    "gujarati": "Y-અક્ષ"
+  },
+    {
+        "index": 9,
+        "title": "clockTitle",
+        "english": "Origin (O)",
+        "hindi": "इंटरैक्टिव घड़ी",
+        "marathi": "इंटरॅक्टिव घड्याळ",
+        "telugu": "ఇంటరాక్టివ్ క్లాక్",
+        "gujarati": "ઊગમ િબંદુ (O)"
+    },
+  {
+    "index": 10,
+    "title": "clockDescription",
+    "english": "A horizontal line on the graph that represents time, usually measured in seconds, minutes, or hours.",
+    "hindi": "समय निर्धारित करने के लिए सुइयों को घुमाएँ",
+    "marathi": "वेळ सेट करण्यासाठी काटे हलवा",
+    "telugu": "సమయాన్ని సెట్ చేయడానికి ముల్లులను కదిలించండి",
+    "gujarati": "આલેખ પરની એક આડી રેખા જે સમય દશાવે છે, જે સામાન્ય રીતે સેકન્ડ, મિનિટ કે કલાકમાં મપાય છે."
+  },
+  {
+    "index": 11,
+    "title": "checkButton",
+    "english": "A vertical line on the graph that shows the distance covered by an object, usually measured in metres or kilometres.",
+    "hindi": "जाँचें",
+    "marathi": "तपासा",
+    "telugu": "తనిఖీ చేయండి",
+    "gujarati": "આલેખ પરની એક ઊભી રેખા જે પદાર્થ દ્વારા કપાયેલું અંતર દશાવે છે, જે સામાન્ય રીતે મીટર કે કિલોમીટરમાં મપાય છે."
+  },
+  {
+    "index": 12,
+    "title": "nextButton",
+    "english": "The point where the x-axis and y-axis meet; it represents the starting position at time zero and distance zero.",
+    "hindi": "अगला",
+    "marathi": "पुढील",
+    "telugu": "తదుపరి",
+    "gujarati": "તે  બિંદુ જ્યાં x-અક્ષ અને y-અક્ષ એકબીજાને છેદે છે; તે સમય શૂન્ય અને અંતર શૂન્ય પરની પ્રારંભિક સ્થિ િત દશાવે છે."
+  },
+  {
+    "index": 13,
+    "title": "feedbackCorrect",
+    "english": "Experiment",
+    "hindi": "🎉 बहुत बढ़िया काम!",
+    "marathi": "🎉 उत्कृष्ट कार्य!",
+    "telugu": "🎉 అద్భుతమైన పని!",
+    "gujarati": "પ્રયોગ"
+  },
+  {
+    "index": 14,
+    "title": "feedbackIncorrect",
+    "english": "Click on the arrow to draw x-axis.",
+    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
+    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
+    "gujarati": "X-અક્ષ દોરવા માટે તીર પર ક્લિક કરો."
+  },
+  {
+    "index": 15,
+    "title": "feedbackIncorrectAMPM",
+    "english": "Click on the arrow to draw y-axis.",
+    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
+    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
+    "gujarati": "Y-અક્ષ દોરવા માટે તીર પર ક્લિક કરો."
+  },
+  {
+    "index": 16,
+    "title": "timeOfDayMorning",
+    "english": "Click on the Show scale button",
+    "hindi": "सुबह",
+    "marathi": "सकाळ",
+    "telugu": "ఉదయం",
+    "gujarati": "માપપટ્ટી બતાવો બટન પર ક્લિક કરો."
+  },
+  {
+    "index": 17,
+    "title": "timeOfDayAfternoon",
+    "english": "Drag the time slider to observe the motion of the car.",
+    "hindi": "दोपहर",
+    "marathi": "दुपार",
+    "telugu": "మధ్యాహ్నం",
+    "gujarati": "કારની ગતિનું અવલોકન કરવા માટે સમય સ્લાઇડરને ખેંચો. "
+  },
+  {
+    "index": 18,
+    "title": "timeOfDayEvening",
+    "english": "Click next to understand the motion of the car.",
+    "hindi": "शाम",
+    "marathi": "संध्याकाळ",
+    "telugu": "సాయంత్రం",
+    "gujarati": "કારની ગતિને સમજવા માટે આગલું પર ક્લિક કરો."
+  },
+  {
+    "index": 19,
+    "title": "timeOfDayNight",
+    "english": "From points A to B, the car is moving forward with a constant speed. The graph is a straight line with a slope.",
+    "hindi": "रात",
+    "marathi": "रात्र",
+    "telugu": "రాత్రి",
+    "gujarati": "બિંદુ A થી B સુધી, કાર અચળ ઝડપથી આગળ વધી રહી છે. આલેખ ઢાળવાળી સીધી રેખા છે."
+  },
+  {
+    "index": 20,
+    "title": "completeTitle",
+    "english": "From points B to C, the car is at rest. The graph is a straight line parallel to the x-axis. ",
+    "hindi": "✨आप एक टाइम निंजा हैं!✨",
+    "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+    "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
+    "gujarati": "બિંદુ B થી C સુધી, કાર સ્થિર સ્થિ િતમાં છે. આલેખ એ x-અક્ષની સમાંતર સીધી રેખા છે."
+  },
+  {
+    "index": 21,
+    "title": "completeMessage",
+    "english": "From points C to D, the car is moving forward; however, the speed is not constant. The graph shows a curved line.",
+    "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
+    "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+    "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
+    "gujarati": "બિંદુ C થી D સુધી, કાર આગળ વધી રહી છે; પરંતુ તેની ઝડપ અચળ નથી. આલેખ વક્ર રેખા દશાવે છે."
+  },
+  {
+    "index": 22,
+    "title": "statFirstTry",
+    "english": "Click reset to repeat the activity or click the menu for more",
+    "hindi": "पहली कोशिश में सही",
+    "marathi": "पहिल्या प्रयत्नात बरोबर",
+    "telugu": "మొదటి ప్రయత్నంలో సరి",
+    "gujarati": "પ્રવૃિત્ત ફરીથી કરવા માટે રીસેટ પર ક્લિક કરો અથવા વધુ માટે મેનૂ પર ક્લિક કરો."
+  },
+  {
+    "index": 23,
+    "title": "A ray detected in the direction",
+    "english": "Practice",
+    "hindi": "सटीकता",
+    "marathi": "अचूकता",
+    "telugu": "ఖచ్చితత్వం",
+    "gujarati": "પ્રેક્ટિસ"
+  },
+  {
+    "index": 24,
+    "title": "playAgainTitle",
+    "english": "The graph shows the motion of a car. The straight line suggests that _____",
+    "hindi": "फिर से खेलें",
+    "marathi": "पुन्हा खेळा",
+    "telugu": "మళ్లీ ఆడండి",
+    "gujarati": "આલેખ એક કારની ગતિ દશાવે છે. સીધી રેખા સૂચવે છે કે _____ "
+  },
+    {
+        "index": 25,
+        "title": "tutorialTitle",
+        "english": "Drag labels to appropriate places",
+        "hindi": "कैसे खेलें",
+        "marathi": "कसे खेळायचे",
+        "telugu": "ఎలా ఆడాలి",
+        "gujarati": "<b>લેબલોને યોગ્ય સ્થાનો પર ખેંચો.</b>"
+    },
+  {
+    "index": 26,
+    "title": "tutorialDescription",
+    "english": "The car is not moving at all",
+    "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
+    "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
+    "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
+    "gujarati": "કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે)."
+  },
+  {
+    "index": 27,
+    "title": "tutorialStep1",
+    "english": "The car is moving with a changing speed",
+    "hindi": "प्रश्न में समय देखें।",
+    "marathi": "प्रश्नातील वेळ पहा.",
+    "telugu": "ప్రశ్నలో సమయం చూడండి.",
+    "gujarati": "કાર બદલાતી ઝડપ સાથે ગતિ કરી રહી છે."
+  },
+    {
+        "index": 28,
+        "title": "tutorialStep2",
+        "english": "● <indent=2em>A distance-time graph helps us understand how far something has moved over time.</indent><br>● <indent=2em>Time is shown on the x-axis, and distance is on the y-axis.</indent><br>● <indent=2em>A straight-line graph with a positive slope indicates that the object is moving at a constant speed.</indent><br>● <indent=2em>If the line is curved or uneven, the speed is changing. </indent><br>● <indent=2em>A straight line parallel to the x-axis indicates the object is at rest.</indent><br>● <indent=2em>Choosing the right scale on the graph is like selecting the right zoom level on a map—it helps us see the journey clearly without confusion.</indent>",
+        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
+        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
+        "gujarati": "● <indent=2em>અંતર-સમયનો આલેખ આપણને એ સમજવામાં મદદ કરે છે કે સમયની સાથે કોઈ પદાર્થ કેટલો દૂર ગયો છે.</indent><br>● <indent=2em>આલેખમાં સમય x-અક્ષ પર અને અંતર y-અક્ષ પર દશાવવામાં આવે છે.</indent><br>● <indent=2em>ધન ઢાળવાળી સીધી રેખાનો આલેખ સૂચવે છે કે પદાર્થ અચળ ઝડપથી ગતિ કરી રહ્યો છે.</indent><br>● <indent=2em>જો આલેખની રેખા વક્ર  અથવા અસમાન હોય, તો તેનો અર્થ છે કે ઝડપ બદલાઈ રહી છે.</indent><br>● <indent=2em>x-અક્ષને સમાંતર સીધી રેખા સૂચવે છે કે પદાર્થ સ્થિર છે.</indent><br>● <indent=2em>આલેખ પર યોગ્ય પ્રમાણમાપ પસંદ કરવું એ નકશા પર યોગ્ય ઝૂમ લેવલ પસંદ કરવા જેવું છે—તે આપણને ગૂંચવણ વગર મુસાફરીને સ્પષ્ટ રીતે જોવામાં મદદ કરે છે.</indent>"
+    },
+  {
+    "index": 29,
+    "title": "tutorialStep3",
+    "english": "The car is moving with constant speed",
+    "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
+    "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+    "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
+    "gujarati": "કાર અચળ ઝડપે ગતિ કરી રહી છે. "
+  },
+  {
+                "index": 145,
+                "title": "Quiz Q1 Correct Feedback",
+                "english": "Correct! A straight line with a slope on a distance-time graph indicates uniform motion, meaning the object is moving with constant speed.",
+                "hindi": "",
+                "marathi": "",
+                "telugu": "",
+                "gujarati": "સાચું! અંતર-સમયના આલેખમાં ઢાળવાળી સુરેખા નિય િમત ગતિ  સૂચવે છે, જેનો અર્થ છે કે પદાર્થ અચળ ઝડપે ગતિ કરી રહ્યો છે."
+},
+            {
+                "index": 146,
+                "title": "Quiz Q1 Incorrect Feedback",
+                "english": "Incorrect! A straight line with a slope on a distance-time graph indicates uniform motion, meaning the object is moving with constant speed.",
+                "hindi": "",
+                "marathi": "",
+                "telugu": "",
+                "gujarati": "ખોટું! અંતર-સમયના આલેખમાં ઢાળવાળી સુરેખા નિય િમત ગતિ સૂચવે છે, જેનો અર્થ છે કે પદાર્થ અચળ ઝડપે ગતિ કરી રહ્યો છે."
+            },
+  {
+    "index": 32,
+    "title": "Show Scale",
+    "english": "The graph shows the motion of a car. The straight line parallel to x-aixs suggests that _____",
+    "hindi": "हाँ",
+    "marathi": "होय",
+    "telugu": "అవును",
+    "gujarati": "આલેખ એક કારની ગતિ દશાવે છે. X-અક્ષને સમાંતર સુરેખા સૂચવે છે કે _____"
+  },
+  {
+    "index": 33,
+    "title": "Hide Scale",
+    "english": "Hide Scale",
+    "hindi": "नहीं",
+    "marathi": "नाही",
+    "telugu": "కాదు",
+    "gujarati": "માપપટ્ટી છુપાવો"
+  },
+  {
+    "index": 34,
+    "title": "languageSelectTitle",
+    "english": "Time (s)",
+    "hindi": "भाषा चुनें",
+    "marathi": "भाषा निवडा",
+    "telugu": "భాషను ఎంచుకోండి",
+    "gujarati": "સમય (s)"
+  },
+  {
+    "index": 35,
+    "title": "langPopupTitle",
+    "english": "Distance vs Time Graph",
+    "hindi": "अपनी भाषा चुनें",
+    "marathi": "तुमची भाषा निवडा",
+    "telugu": "మీ భాషను ఎంచుకోండి",
+    "gujarati": "અંતર વિરુદ્ધ સમયનો આલેખ"
+  },
+  {
+    "index": 36,
+    "title": "langPopupSubtitle",
+    "english": "Submit",
+    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
+    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
+    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
+    "gujarati": "સબમિટ"
+  },
+  {
+    "index": 37,
+    "title": "checkButton",
+    "english": "vs", 
+    "hindi": "जाँचें",
+    "marathi": "तपासा",
+    "telugu": "తనిఖీ చేయండి",
+    "gujarati": "વિરુદ્ધ"
+  },
+    {
+        "index": 38,
+        "title": "nextButton",
+        "english": "Time(Second)",
+        "hindi": "अगला",
+        "marathi": "पुढील",
+        "telugu": "తదుపరి",
+        "gujarati": "સમય (સેકન્ડમાં)"
+    },
+    {
+        "index": 39,
+        "title": "feedbackCorrect",
+        "english": "Distance from the starting point (m)",
+        "hindi": "🎉 बहुत बढ़िया काम!",
+        "marathi": "🎉 उत्कृष्ट कार्य!",
+        "telugu": "🎉 అద్భుతమైన పని!",
+        "gujarati": "શરૂઆતના  બિંદુથી અંતર (મીટરમાં)"
+    },
+  {
+    "index": 40,
+    "title": "feedbackIncorrect",
+    "english": "Ok",
+    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
+    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
+    "gujarati": "બરાબર"
+  },
+  {
+    "index": 41,
+    "title": "feedbackIncorrectAMPM",
+    "english": "Time (in minutes)",
+    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
+    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
+    "gujarati": "સમય (મિનિટમાં)"
+  },
+  {
+    "index": 42,
+    "title": "timeOfDayMorning",
+    "english": "Time (in minutes)",
+    "hindi": "सुबह",
+    "marathi": "सकाळ",
+    "telugu": "ఉదయం",
+    "gujarati": "સમય (મિનિટમાં)."
+  },
+  {
+    "index": 43,
+    "title": "timeOfDayAfternoon",
+    "english": "Distance (in km)",
+    "hindi": "दोपहर",
+    "marathi": "दुपार",
+    "telugu": "మధ్యాహ్నం",
+    "gujarati": "અંતર (કિલોમીટરમાં)"
+  },
+  {
+    "index": 44,
+    "title": "In front of the mirror",
+    "english": "Calculation",
+    "hindi": "शाम",
+    "marathi": "संध्याकाळ",
+    "telugu": "సాయంత్రం",
+    "gujarati": "ગણતરી"
+  },
+    {
+        "index": 45,
+        "title": "timeOfDayNight",
+        "english": "Distance",
+        "hindi": "रात",
+        "marathi": "रात्र",
+        "telugu": "రాత్రి",
+        "gujarati": "અંતર"
+    },
+  {
+    "index": 46,
+    "title": "completeTitle",
+    "english": "Time",
+    "hindi": "✨आप एक टाइम निंजा हैं!✨",
+    "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+    "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
+    "gujarati": "સમય"
+  },
+  {
+    "index": 47,
+    "title": "completeMessage",
+    "english": "Show Scale",
+    "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
+    "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+    "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
+    "gujarati": "માપપટ્ટી બતાવો"
+  },
+    {
+        "index": 48,
+        "title": "statFirstTry",
+        "english": "For the motion of the car, the scales are given as , <br>X-axis : 1 unit = 1 second <br>Y-axis = 1 unit = 5 metre",
+        "hindi": "पहली कोशिश में सही",
+        "marathi": "पहिल्या प्रयत्नात बरोबर",
+        "telugu": "మొదటి ప్రయత్నంలో సరి",
+        "gujarati": "કારની ગતિ માટે પ્રમાણમાપ નીચે મુજબ આપેલ છે. <br>X-અક્ષ : 1 એકમ = 1 સેકન્ડ<br>Y-અક્ષ : 1 એકમ = 5 મીટર"
+    },
+  {
+    "index": 49,
+    "title": "statAccuracy",
+    "english": "Correct! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
+    "hindi": "सटीकता",
+    "marathi": "अचूकता",
+    "telugu": "ఖచ్చితత్వం",
+    "gujarati": "સાચું! આલેખમાં, X-અક્ષને સમાંતર સુરેખા સૂચવે છે કે કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે), કારણ કે કાપેલું અંતર એકસમાન રહે છે."
+  },
+  {
+    "index": 50,
+    "title": "playAgainTitle",
+    "english": "Incorrect! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
+    "hindi": "फिर से खेलें",
+    "marathi": "पुन्हा खेळा",
+    "telugu": "మళ్లీ ఆడండి",
+    "gujarati": "ખોટું! આલેખમાં, X-અક્ષને સમાંતર સુરેખા સૂચવે છે કે કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે), કારણ કે કાપેલું અંતર એકસમાન રહે છે."
+  },
+  {
+    "index": 51,
+    "title": "Telescope",
+    "english": "Bar Graph-1",
+    "hindi": "कैसे खेलें",
+    "marathi": "कसे खेळायचे",
+    "telugu": "ఎలా ఆడాలి",
+    "gujarati": "બાર આલેખ-1"
+  },
+    {
+        "index": 52,
+        "title": "shaving mirror",
+        "english": "Click next to learn more about it",
+        "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
+        "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
+        "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
+        "gujarati": "તેના વિશે વધુ જાણવા માટે આગલુંં પર ક્લિક કરો."
+    },
+    {
+        "index": 53,
+        "title": "tutorialStep1",
+        "english": "(1 min , 1 km)",
+        "hindi": "प्रश्न में समय देखें।",
+        "marathi": "प्रश्नातील वेळ पहा.",
+        "telugu": "ప్రశ్నలో సమయం చూడండి.",
+        "gujarati": "(1  મિનિટ , 1  કિમી)"
+    },
+    {
+        "index": 54,
+        "title": "tutorialStep2",
+        "english": "(2 min , 2 km)",
+        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
+        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
+        "gujarati": "(2  મિનિટ , 2  કિમી)"
+    },
+  {
+    "index": 55,
+    "title": "tutorialStep3",
+    "english": "The pressure of water above forces it down",
+    "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
+    "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+    "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
+    "gujarati": "ઉપરના પાણીનું દબાણ તેને નીચેની તરફ ધકેલે છે."
+  },
+  {
+    "index": 56,
+    "title": "tutorialStep4",
+    "english": "The shape of the submarine changes",
+    "hindi": "जब आप तैयार हों तो जाँचें पर क्लिक करें।",
+    "marathi": "तुम्ही तयार झाल्यावर तपासा वर क्लिक करा.",
+    "telugu": "మీరు సిద్ధంగా ఉన్నప్పుడు తనిఖీ చేయండి క్లిక్ చేయండి.",
+    "gujarati": "સબમરીનનો આકાર બદલાય છે."
+  },
+  {
+    "index": 57,
+    "title": "closeConfirmMessage",
+    "english": "Let us explore",
+    "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
+    "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
+    "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
+    "gujarati": "ચાલો આપણે શોધીએ"
+  },
+  {
+    "index": 58,
+    "title": "confirmYes",
+    "english": "Correct! When water fills the submarine’s tanks, it becomes heavier than the water it displaces, causing it to sink.",
+    "hindi": "हाँ",
+    "marathi": "होय",
+    "telugu": "అవును",
+    "gujarati": "સાચું! જ્યારે સબમરીનની ટાંકીને પાણીથી ભરી દેવામાં આવે, ત્યારે તે તેના દ્વારા વિસ્થાપિત કરેલા પાણી કરતાં વજનદાર બને છે, જેથી તે ડૂબી જાય છે."
+  },
+  {
+    "index": 59,
+    "title": "Which of the following statements is true about a distance-time graph with a straight line?",
+    "english": "Incorrect! A submarine sinks because the added water increases its weight, making it denser than the surrounding water.",
+    "hindi": "नहीं",
+    "marathi": "नाही",
+    "telugu": "కాదు",
+    "gujarati": "ખોટું! સબમરીન ડૂબે છે કારણ કે ઉમેરવામાં આવેલ પાણી તેનું વજન વધારે છે, જે તેની ઘનતા આસપાસના પાણીની ઘનતા કરતાંં વધારે છે."
+  },
+  {
+    "index": 60,
+    "title": "languageSelectTitle",
+    "english": "Why do ships float on the water despite being made of heavy metal?",
+    "hindi": "भाषा चुनें",
+    "marathi": "भाषा निवडा",
+    "telugu": "భాషను ఎంచుకోండి",
+    "gujarati": "શા માટે ભારે ધાતુઓના બનેલા હોવા છતાં જહાજ પાણી પર તરે છે?"
+  },
+  {
+    "index": 61,
+    "title": "langPopupTitle",
+    "english": "The shape of the ship allows it to displace more water, creating enough buoyant force.",
+    "hindi": "अपनी भाषा चुनें",
+    "marathi": "तुमची भाषा निवडा",
+    "telugu": "మీ భాషను ఎంచుకోండి",
+    "gujarati": "જહાજનો આકાર તેને વધુ પાણી વિસ્થાપિત કરવાની મંજૂરી આપે છે, જેના કારણે પૂરતું ઉત્પ્લાવક બળ ઉત્પન્ન થાય છે."
+  },
+  {
+    "index": 62,
+    "title": "langPopupSubtitle",
+    "english": "Water has less density than metal",
+    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
+    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
+    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
+    "gujarati": "પાણી ધાતુ કરતાંં ઓછી ઘનતા ધરાવે છે."
+  },
+  {
+    "index": 63,
+    "title": "langPopupSubtitle",
+    "english": "The ship is made of waterproof material",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "જહાજ જળરોધક પદાર્થથી બનેલું છે."
+  },
+   {
+    "index": 64,
+    "title": "Focal Length",
+    "english": "The ship is pushed by ocean currents",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "જહાજ સમુદ્રી પ્રવાહોથી ધકેલાય છે."
+  },
+   {
+    "index": 65,
+    "title": "Gujarati",
+    "english": "",
+    "hindi": "",
+    "marathi": "U]HZFTL",
+    "telugu": "",
+    "gujarati": ""
+  },
+   {
+    "index": 66,
+    "title": "langPopupSubtitle",
+    "english": "Labels",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "લેબલ્સ"
+  },
+    {
+    "index": 67,
+    "title": "langPopupSubtitle",
+    "english": "Quiz",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રશ્નોત્તરી"
+  },
+  {
+    "index": 68,
+    "title": "Activity",
+    "english": "Activity",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રવૃિત્ત"
+  },
+   {
+    "index": 69,
+    "title": "langPopupSubtitle",
+    "english": "Summary",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સારાંશ"
+  },
+   {
+    "index": 70,
+    "title": "langPopupSubtitle",
+    "english": "Observation Table",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "નિરીક્ષણ કોષ્ટક"
+  },
+    {
+    "index": 71,
+    "title": "langPopupSubtitle",
+    "english": "Question",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રશ્ન"
+  },
+   {
+    "index": 72,
+    "title": "langPopupSubtitle",
+    "english": "Continue",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ચાલુ રાખો"
+  },
+   {
+    "index": 73,
+    "title": "langPopupSubtitle",
+    "english": "Click on any label to zoom in and read about it.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કોઈપણ લેબલ પર ક્લિક કરીને ઝૂમ ઇન કરો અને તેના વિશે વાંચો."
+  },
+  {
+    "index": 74,
+    "title": "langPopupSubtitle",
+    "english": "Correct! The ship's shape increases the displaced water volume, making the buoyant force greater than its weight.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું ! જહાજનો આકાર વિસ્થાપિત પાણીના કદને વધારે છે, જે ઉત્પ્લાવક બળને તેના વજન કરતાં વધારે બનાવે છે."
+  },
+  {
+    "index": 75,
+    "title": "langPopupSubtitle",
+    "english": "Incorrect! Ships float not because of their material but due to their shape and the amount of water they displace.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ખોટું! જહાજ તેમના પદાથોને કારણે નહીં પરંતુ તેમના આકાર અને તેઓ જે પાણીનું વિસ્થાપન કરે છે તેના કારણે તરતા રહે છે."
+  },
+  {
+    "index": 76,
+    "title": "langPopupSubtitle",
+    "english": "Why is it easier to lift a bucket underwater than in the air?",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "શા માટે હવા કરતાંં પાણીની અંદર ડોલને ઊંચકવી સહેલી છે?"
+  },
+  {
+    "index": 77,
+    "title": "langPopupSubtitle",
+    "english": "Water absorbs some of the bucket’s weight",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણી ડોલમાંના અમુક વજનને શોષી લે છે."
+  },
+  {
+    "index": 78,
+    "title": "langPopupSubtitle",
+    "english": "The bucket becomes lighter when wet",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": " ડોલ જ્યારે ભીની હોય ત્યારે તે હલકી હોય છે."
+  },
+  {
+    "index": 79,
+    "title": "langPopupSubtitle",
+    "english": "The density of water is lower than air",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણીની ઘનતા હવાની ઘનતા કરતાં ઓછી છે."
+  },
+  {
+    "index": 80,
+    "title": "langPopupSubtitle",
+    "english": "Water pressure pushes the bucket upward, making it feel lighter.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણીનું દબાણ ડોલને ઉપર ધકેલે છે, જેનાથી તે હલકી લાગશે."
+  },
+  {
+    "index": 81,
+    "title": "langPopupSubtitle",
+    "english": "Accuracy",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ચોકસાઈ"
+  },
+  {
+    "index": 82,
+    "title": "langPopupSubtitle",
+    "english": "Incorrect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ખોટું"
+  },
+  {
+    "index": 83,
+    "title": "langPopupSubtitle",
+    "english": "Correct",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું"
+  },
+  {
+    "index": 84,
+    "title": "langPopupSubtitle",
+    "english": "Correct! The buoyant force exerted by water reduces the effective weight of the bucket, making it easier to lift.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું! પાણી દ્વારા લગાવવામાં આવતું ઉત્પ્લાવક બળ ડોલ પર લાગતું અસરકારક બળ ઓછું કરે છે, જે તેને ઊંચકવામાં સરળ બનાવે છે."
+  },
+  {
+    "index": 85,
+    "title": "langPopupSubtitle",
+    "english": "Show Label",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "લેબલ બતાવો"
+  },
+  {
+    "index": 86,
+    "title": "langPopupSubtitle",
+    "english": "Incorrect! Water’s upward buoyant force makes objects feel lighter underwater.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ખોટું! પાણીનું ઉપરની તરફ લાગતું ઉત્પ્લાવક બળ પાણીની અંદર વસ્તુને હલકી બનાવે છે."
+  },
+  {
+    "index": 87,
+    "title": "infinity1",
+    "english": "Store Data",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "માહિતી સંગ્રહ"
+  },
+  {
+    "index": 88,
+    "title": "Click on the Store data button to record the observation",
+    "english": "Reset",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "રીસેટ"
+  },
+  {
+    "index": 89,
+    "title": "At C",
+    "english": "Move the slider to see how changes in voltage affect the current",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વોલ્ટેજમાં ફેરફાર કરતા તે વિદ્યુતપ્રવાહને કેવી રીતે અસર કરે છે. તે જોવા માટે સ્લાઈડરને ખસેડો."
+  },
+  {
+    "index": 90,
+    "title": "Between F And C",
+    "english": "Between F And C",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "F અને C વચ્ચે"
+  },
+  {
+    "index": 91,
+    "title": "At F",
+    "english": "At F",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "F પર"
+  },
+  {
+    "index": 92,
+    "title": "Between P And F",
+    "english": "Between P And F",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "P અને F વચ્ચે"
+  },
+  {
+    "index": 93,
+    "title": "langPopupSubtitle",
+    "english": "An image is the reproduction of an object formed by reflection (in mirrors).",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબ એ પરાવર્તન (અરીસામાં) દ્વારા રચાયેલી વસ્તુની પ્રતિકૃતિ છે."
+  },
+  {
+    "index": 94,
+    "title": "langPopupSubtitle",
+    "english": "The focal length is the distance between the pole (P) and the principal focus (F) of the mirror.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કેન્દ્ર લંબાઈ એ અરીસાના ધ્રુુવ (P) અને મુખ્ય કેન્દ્ર (F) વચ્ચેનું અંતર છે."
+  },
+  {
+    "index": 95,
+    "title": "langPopupSubtitle",
+    "english": "Position of the Object",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વસ્તુની સ્થિ િત"
+  },
+  {
+    "index": 96,
+    "title": "langPopupSubtitle",
+    "english": "Between infinity and pole P of the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અનંત અને અરીસાના પોલ P વચ્ચે"
+  },
+  {
+    "index": 97,
+    "title": "langPopupSubtitle",
+    "english": "At Focus (F′)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F′) પર"
+  },
+  {
+    "index": 98,
+    "title": "langPopupSubtitle",
+    "english": "At Centre of Curvature (C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વક્રતા કેન્દ્ર (C) પર"
+  },
+  {
+    "index": 100,
+    "title": "langPopupSubtitle",
+    "english": "Between Focus (F) and Centre (C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F) અને કેન્દ્ર (C) વચ્ચે"
+  },
+  {
+    "index": 101,
+    "title": "langPopupSubtitle",
+    "english": "S.No",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ક્રમ"
+  },
+  {
+    "index": 102,
+    "title": "langPopupSubtitle",
+    "english": "Between Focus (F) and Mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F) અને અરીસા વચ્ચે"
+  },
+  {
+    "index": 103,
+    "title": "langPopupSubtitle",
+    "english": "Position of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબની સ્થિ િત"
+  },
+  {
+    "index": 104,
+    "title": "langPopupSubtitle",
+    "english": "At focus F', Behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ F′ પર, અરીસાની પાછળ"
+  },
+  {
+    "index": 105,
+    "title": "langPopupSubtitle",
+    "english": "Between pole P and F', of the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પોલ P અને F′ વચ્ચે, અરીસાની"
+  },
+  {
+    "index": 106,
+    "title": "langPopupSubtitle",
+    "english": "Closer to Focus, behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસની નજીક, અરીસાની પાછળ"
+  },
+  {
+    "index": 107,
+    "title": "langPopupSubtitle",
+    "english": "Between Pole and Mirror, behind it",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પોલ અને અરીસા વચ્ચે, તેની પાછળ"
+  },
+  {
+    "index": 108,
+    "title": "langPopupSubtitle",
+    "english": "Nature of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબનો પ્રકાર"
+  },
+  {
+    "index": 109,
+    "title": "langPopupSubtitle",
+    "english": "Virtual, Erect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "આભાસી, ઊભું"
+  },
+  {
+    "index": 110,
+    "title": "langPopupSubtitle",
+    "english": "Size of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબનું કદ"
+  },
+  {
+    "index": 111,
+    "title": "langPopupSubtitle",
+    "english": "Highly diminished, Point size",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અત્યંત નાનું,  બિંદુ કદ"
+  },
+  {
+    "index": 112,
+    "title": "langPopupSubtitle",
+    "english": "Diminished",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "નાનું"
+  },
+  {
+    "index": 113,
+    "title": "langPopupSubtitle",
+    "english": "Slightly larger",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "થોડું મોટું"
+  },
+  {
+    "index": 114,
+    "title": "langPopupSubtitle",
+    "english": "Orientation",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "દિશા"
+  },
+  {
+    "index": 115,
+    "title": "langPopupSubtitle",
+    "english": "Upright",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊભું"
+  },
+  {
+    "index": 116,
+    "title": "langPopupSubtitle",
+    "english": "S. No",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અ.નં"
+  },
+  {
+    "index": 117,
+    "title": "Centre of Curvature(C)",
+    "english": "Centre of Curvature(C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વક્રતા કેન્દ્ર (C)"
+  },
+  {
+    "index": 118,
+    "title": "Next",
+    "english": "Next",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "આગલું"
+  },
+  {
+    "index": 119,
+    "title": "select at F From the drop down menu",
+    "english": "From the drop down menu, select at F as the position of the object \nand observe the formation of image. ",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ડ્રોપ ડાઉન મેનુમાંથી, F પર વસ્તુનું સ્થાન પસંદ કરો અને પ્રતિબિંબની રચનાનું અવલોકન કરો."
+  },
+  {
+    "index": 120,
+    "title": "Between Pole",
+    "english": "Between Pole and Focus, behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ધ્રુુવ અને ફોકસ વચ્ચે, અરીસાની પાછળ"
+  },
+  {
+    "index": 121,
+    "title": "Virtual and Uprigh",
+    "english": "Virtual and Upright",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "આભાસી અને સીધું"
+  },
+  {
+    "index": 122,
+    "title": "Summary",
+    "english": "    Summary",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "    સારાંશ"
+  },
+  {
+    "index": 123,
+    "title": "select at F",
+    "english": "● <indent=2em>A <b>convex mirror</b> is a spherical mirror with its  <b>mouth.</b> It plays a key role in both <b>reflecting surface curved outward,</b>like the back of a spoon.</indent>\n● <indent=2em>It <b>causes divergence</b> of reflected rays, meaning they spread out after reflection.</indent>\n● <indent=2em>The reflected rays appear to come from a point behind the mirror, forming a virtual image.</indent>\n● <indent=2em>Images formed by a convex mirror are always <b>virtual, erect, and diminished,</b> no matter where the object is placed.</indent>\n● <indent=2em>Since the image is formed behind the mirror, it cannot be projected on a screen.</indent>\n● <indent=2em>The image moves closer to the focus as the object moves farther from the mirror.</indent>\n● <indent=2em>Ray diagrams are used to understand the behaviour of light rays and image formation.</indent>\n● <indent=2em>Convex mirrors have a <b>wider field of view</b> because they reflect light from a larger area. Due to this property, they are commonly used as <b>rear-view mirrors</b> in vehicles.</indent>",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "● <indent=2em>બહિગોળ અરીસો એ ગોળીય અરીસો છે જેની પરાવર્તિત સપાટી ચમચીના પાછળના ભાગની જેમ બહારની તરફ વળેલી હોય છે.</indent>\n● <indent=2em>તે પરાવર્તિત કિરણોના અપસરણનું કારણ બને છે, એટલે કે તે પરાવર્તન પછી ફેલાય છે.</indent>\n● <indent=2em>પરાવર્તિત કિરણો અરીસાની પાછળના  બિંદુથી આવતા દેખાય છે, જે એક આભાસી પ્રતિબિંબ રચે છે.</indent>\n● <indent=2em>બહિગોળ અરીસા વડે રચાયેલું પ્રતિબિંબ હંમેશા આભાસી, સીધું અને નાનું હોય છે, પછી ભલે તે વસ્તુ ક્યાં પણ મૂકવામાં આવે.</indent>\n● <indent=2em>પ્રતિબિંબ અરીસાની પાછળ બનતું હોવાથી, તેને પડદા પર પ્રક્ષેપિત કરી શકાતું નથી.</indent>\n● <indent=2em>જેમ જેમ વસ્તુ અરીસાથી દૂર જાય છે તેમ તેમ પ્રતિબિંબ કેન્દ્રની નજીક જાય છે.</indent>\n● <indent=2em>પ્રકાશના કિરણોની પ્રકૃતિ અને પ્રતિબિંબની રચનાને સમજવા માટે કિરણાકૃતિનો ઉપયોગ થાય છે.</indent>\n● <indent=2em>બહિગોળ અરીસાનો દૃશ્યક્ષેત્ર વિશાળ હોય છે કારણ કે તે મોટા વિસ્તારમાંથી પ્રકાશને પરાવર્તિત કરે છે. આ ગુણધર્મને કારણે, તે સામાન્ય રીતે વાહનોમાં પાછળના દૃશ્યક્ષેત્રના અરીસા તરીકે ઉપયોગમાં લેવાય છે.</indent>"
+  },
+  {
+    "index": 124,
+    "title": "Introduction content",
+    "english": "",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 125,
+    "title": "Summary Content",
+    "english": "● <indent=2em>Convex mirrors always form virtual, diminished, upright images</indent>\n● <indent=2em>Images appear behind the mirror</indent>\n● <indent=2em>These are used in vehicle mirrors, ATM security, and hallway surveillance</indent>\n● <indent=2em>Other applications include -shop security mirrors, street intersection mirrors, etc.</indent>",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "● <indent=2em>બહિગોળ અરીસો હંમેશા આભાસી, નાનું, સીધું પ્રતિબિંબ રચે છે.</indent>\n● <indent=2em>અરીસાની પાછળ પ્રતિબિંબ દેખાય છે.</indent>\n● <indent=2em>આનો ઉપયોગ વાહનના અરીસા, ATM સુરક્ષા અને હૉલવે સર્વેલન્સમાં થાય છે.</indent>\n● <indent=2em>અન્ય ઉપયોગોમાં દુકાનની સુરક્ષા માટેના અરીસાઓ, રસ્તા પર ટ્રાફિક માટેના અરીસાઓ વગેરેનો સમાવેશ થાય છે.</indent>"
+  },
+  {
+    "index": 126,
+    "title": "Real and Erect",
+    "english": "Real and Erect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વાસ્તવિક અને સીધુ"
+  },
+  {
+    "index": 127,
+    "title": "Inverted and Magnified",
+    "english": "Inverted and Magnified",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊલટું અને મોટું"
+  },
+  {
+    "index": 128,
+    "title": "At the focal point",
+    "english": "At the focal point",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કેન્દ્રબિંદુ પર"
+  },
+  {
+    "index": 129,
+    "title": "At infinity",
+    "english": "At infinity",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અનંત સમયે"
+  },
+  {
+    "index": 130,
+    "title": "",
+    "english": "",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ટેલિસ્કોપ"
+  },
+  {
+    "index": 131,
+    "title": "Introduction",
+    "english": "Introduction",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પરિચય"
+  },
+  {
+    "index": 132,
+    "title": "Side-view mirror of a car",
+    "english": "Side-view mirror of a car",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કારની બાજુનું દ્રશ્ય જોવા માટેનો અરીસો "
+  },
+  {
+    "index": 133,
+    "title": "Solar cooker",
+    "english": "Solar cooker",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સૌર કૂકર"
+  }
+  ]
+}
