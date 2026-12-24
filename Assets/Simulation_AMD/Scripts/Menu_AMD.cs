@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using static QuizManager_AMD;
@@ -184,6 +185,8 @@ public class Menu_AMD : MonoBehaviour, IMenu
         Ykt_CameraMovement.Instance.isUIClicked = false;
         Ykt_CameraMovement.Instance.isfreezeCamera = false;
         Ykt_CameraMovement.Instance.stopOrbit = false;
+        ResetAllButtonsVisual();
+        UpdateButtonFonts(_activityButton);
     }
 
     public GameObject IntroductionPanel;
@@ -215,6 +218,8 @@ public class Menu_AMD : MonoBehaviour, IMenu
         IntroductionPanel.SetActive(false);
         IntroductionButton.GetComponent<Image>().sprite = ButtonSprites[0];
         UnBoldMe(IntroductionButton);
+        ResetAllButtonsVisual();
+      
     }
     public GameObject LabelsHolder;
     public void OnClick_LabelButton()
@@ -238,6 +243,8 @@ public class Menu_AMD : MonoBehaviour, IMenu
         }
         //activity_AMD = FindObjectOfType<Activity_AMD>();
         //activity_AMD.CleanTable();
+        ResetAllButtonsVisual();
+        UpdateButtonFonts(_labelButton);
 
     }
 
@@ -298,6 +305,8 @@ public class Menu_AMD : MonoBehaviour, IMenu
         {
             obj.SetActive(true);
         }
+        ResetAllButtonsVisual();
+        UpdateButtonFonts(_quizButton);
 
     }
     public void OnClick_Summary()
@@ -331,6 +340,8 @@ isInteractable = true;
         {
             obj.SetActive(true);
         }
+        ResetAllButtonsVisual();
+        UpdateButtonFonts(_summaryButton);
 
     }
 
@@ -409,7 +420,7 @@ isInteractable = true;
             DragAndDropLabelsHolder.SetActive(true);
            // AudioManager.instance.Play(9);
               AudioManager_AMD.instance.Play(5);
-            DragAndDropButton.transform.GetChild(0).gameObject.GetComponent<TMPro.TMP_Text>().fontStyle = TMPro.FontStyles.Bold;
+           // DragAndDropButton.transform.GetChild(0).gameObject.GetComponent<TMPro.TMP_Text>().fontStyle = TMPro.FontStyles.Bold;
         }
         else
         {
@@ -429,7 +440,7 @@ isInteractable = true;
             //  QuizButton.GetComponent<Image>().sprite = ButtonSprites[0];
             // QuizPanel.SetActive(true);
           //  AudioManager.instance.Play(9);
-            DragAndDropButton.transform.GetChild(0).gameObject.GetComponent<TMPro.TMP_Text>().fontStyle = TMPro.FontStyles.Bold;
+           // DragAndDropButton.transform.GetChild(0).gameObject.GetComponent<TMPro.TMP_Text>().fontStyle = TMPro.FontStyles.Bold;
         }
         foreach (var v in sphere2)
         {
@@ -639,11 +650,11 @@ isInteractable = true;
             }
             _audioButton.GetComponent<Image>().sprite = AudioSprites[0];
             AudioManager_AMD.instance.Unmute();
-            if(AudioManager_AMD.instance.lastPlayedAudio>=0 && !isHookActivity)
-               // AudioManager_AMD.instance.Play(AudioManager_AMD.instance.lastPlayedAudio);
+           // if(AudioManager_AMD.instance.lastPlayedAudio>=0 && !isHookActivity)
+              AudioManager_AMD.instance.Play(AudioManager_AMD.instance.audioIndex);
             _audioSlider.interactable = true;
             isMute = false;
-            _audioButton.GetComponent<Hover>().enabled = true;
+          //  _audioButton.GetComponent<Hover>().enabled = true;
         }
         else
         {
@@ -663,7 +674,7 @@ isInteractable = true;
 
     public void BoldMe(Button b)
     {
-        b.transform.GetChild(0).GetComponent<TMP_Text>().fontStyle = FontStyles.Bold;
+       // b.transform.GetChild(0).GetComponent<TMP_Text>().fontStyle = FontStyles.Bold;
     }
     public void UnBoldMe(Button b)
     {
@@ -671,10 +682,12 @@ isInteractable = true;
     }
 
     public GameObject LangDropdown;
+    public GameObject LangPanel;
     public GameObject Arrow;
     public void OnClick_LangButton()
     {
         LangDropdown.SetActive(!LangDropdown.activeInHierarchy);
+        LangPanel.SetActive(!LangPanel.activeInHierarchy);
         if (LangDropdown.activeInHierarchy)
         {
             Arrow.transform.rotation = Quaternion.Euler(new Vector3(0, 0, 0));
@@ -683,5 +696,138 @@ isInteractable = true;
         {
             Arrow.transform.rotation = Quaternion.Euler(new Vector3(0, 0, 180));
         }
+    }
+    [Header("English Fonts")]
+    public TMP_FontAsset EnglishRegular;
+    public TMP_FontAsset EnglishBold;
+
+    [Header("Hindi/Marathi Fonts")]
+    public TMP_FontAsset DevanagariRegular;
+    public TMP_FontAsset DevanagariBold;
+
+    [Header("Gujarati Fonts")]
+    public TMP_FontAsset GujaratiRegular;
+    public TMP_FontAsset GujaratiBold;
+
+    [Header("Telugu Fonts")]
+    public TMP_FontAsset TeluguRegular;
+    public TMP_FontAsset TeluguBold;
+
+    void GetFontsByLanguage(out TMP_FontAsset normalFont, out TMP_FontAsset boldFont)
+    {
+        string lang = LocalizationManager.instance.ActiveLanguage;
+
+        switch (lang)
+        {
+            case "English":
+                normalFont = EnglishRegular;
+                boldFont = EnglishBold;
+                break;
+
+            case "Hindi":
+            case "Marathi":
+                normalFont = DevanagariRegular;
+                boldFont = DevanagariBold;
+                break;
+
+            case "Gujarati":
+                normalFont = GujaratiRegular;
+                boldFont = GujaratiBold;
+                break;
+
+            case "Telugu":
+                normalFont = TeluguRegular;
+                boldFont = TeluguBold;
+                break;
+
+            default:
+                normalFont = EnglishRegular;
+                boldFont = EnglishBold;
+                break;
+        }
+    }
+
+
+    public UnityEvent<bool> OnClickLabel;
+    // public Button _quizButton;
+    public Button _practiceButton;
+
+    private Button currentSelectedButton;
+    void UpdateButtonFonts(Button clickedButton)
+    {
+        GetFontsByLanguage(out TMP_FontAsset normalFont, out TMP_FontAsset boldFont);
+
+        // Introduction always normal
+        _introductionButton.transform.GetChild(0)
+            .GetComponent<TMP_Text>().font = normalFont;
+
+        if (clickedButton == _introductionButton)
+        {
+            currentSelectedButton = null;
+            ResetAllButtonsVisual();
+            return;
+        }
+
+        currentSelectedButton = clickedButton;
+
+        Button[] selectableButtons =
+        {
+        _quizButton,
+        _labelButton,
+        _practiceButton,
+        _activityButton,
+        //_dragAndDrop,
+        //_observation,
+        _summaryButton,
+     _introductionButton,
+    };
+
+        // All normal first
+        foreach (Button btn in selectableButtons)
+        {
+            btn.image.sprite = ButtonSprites[0];
+            btn.transform.GetChild(0)
+                .GetComponent<TMP_Text>().font = normalFont;
+        }
+
+        // Selected Bold
+        if (currentSelectedButton != null)
+        {
+            currentSelectedButton.image.sprite = ButtonSprites[1];
+            currentSelectedButton.transform.GetChild(0)
+                .GetComponent<TMP_Text>().font = boldFont;
+        }
+    }
+
+
+    void ResetAllButtonsVisual()
+    {
+        GetFontsByLanguage(out TMP_FontAsset normalFont, out _);
+
+        Button[] allButtons =
+        {
+        _quizButton,
+        _labelButton,
+        _practiceButton,
+        _activityButton,
+      //  _dragAndDrop,
+       // _observation,
+       _summaryButton,
+     _introductionButton,
+    };
+
+        foreach (Button btn in allButtons)
+        {
+            btn.image.sprite = ButtonSprites[0];
+            btn.transform.GetChild(0)
+                .GetComponent<TMP_Text>().font = normalFont;
+        }
+    }
+
+
+
+    public void OnLanguageChanged()
+    {
+        UpdateButtonFonts(currentSelectedButton);
     }
 }

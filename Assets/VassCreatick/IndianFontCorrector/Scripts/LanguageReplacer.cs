@@ -41,6 +41,9 @@ public class LanguageReplacer : MonoBehaviour
     [HideInInspector] public string Convertedvalue = "";
     private bool initialized = false;
 
+    [Header("Font Control")]
+    public bool IgnoreFontChange = false;
+
     void Awake()
     {
         // Awake intentionally light
@@ -64,19 +67,23 @@ public class LanguageReplacer : MonoBehaviour
         _InputField = GetComponent<TMP_InputField>();
         _DropDown = GetComponent<TMP_Dropdown>();
 
-        
 
-        if(gameObject.CompareTag("Semi_Bold_Text"))
+        if (CompareTag("MenuButton"))
+            IgnoreFontChange = true;
+
+
+
+        if (gameObject.CompareTag("Semi_Bold_Text"))
         {
             English = (TMP_FontAsset)Resources.Load("TamilFont/Duplicate_Poppins-SemiBold SDF");
             Tamil = (TMP_FontAsset)Resources.Load("TamilFont/NotoSansTamil-Regular SDF");
-            Hindi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Regular SDF");
+            Hindi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Bold SDF");
             Telugu = (TMP_FontAsset)Resources.Load("TeluguFonts/NotoSansTelugu-Regular SDF");
             Kannada = (TMP_FontAsset)Resources.Load("KannadaFont/NotoSans Kannada Regular SDF");
             Malayalam = (TMP_FontAsset)Resources.Load("MalayalamFont/NotoSansMalayalam-Regular SDF");
             Bengali = (TMP_FontAsset)Resources.Load("BengaliFonts/NotoSansBengali-Regular SDF");
-            Gujrathi = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-Bold SDF");
-            Marathi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Regular SDF");
+            Gujrathi = (TMP_FontAsset)Resources.Load("GujrathiFonts/NotoSansGujarati-SemiBold");
+            Marathi = (TMP_FontAsset)Resources.Load("HindiFonts/NotoSansDevanagari-Bold SDF");
         }
         else
         {
@@ -191,7 +198,9 @@ public class LanguageReplacer : MonoBehaviour
 
     private void ApplyFontForLanguage(Language language)
     {
+        if (IgnoreFontChange) return;   // 🔥 IMPORTANT LINE
         TMP_FontAsset fontToUse = GetFontForLanguage(language);
+
         if (_Text != null && fontToUse != null) _Text.font = fontToUse;
         if (_InputField != null && fontToUse != null) _InputField.fontAsset = fontToUse;
         if (_DropDown != null && fontToUse != null)

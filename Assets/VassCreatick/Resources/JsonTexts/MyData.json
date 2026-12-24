@@ -13,8 +13,8 @@
         "index": 2,
         "title": "rotateTitle",
         "english": "Imagine you're watching a race—but instead of cheering from the sidelines, you're tracking every move on paper.<br><br>Can a simple line reveal how fast someone ran or when they stopped to catch their breath?",
-        "hindi": "कृपया अपना डिवाइस घुमाएँ",
-        "marathi": "कृपया आपले डिव्हाइस फिरवा",
+        "hindi": "कल्पना कीजिए कि आप एक दौड़ देख रहे हैं—लेकिन किनारे पर खड़े होकर उत्साह बढ़ाने के बजाय, आप कागज़ पर उनकी हर गतिविधि पर नज़र रख रहे हैं।<br><br>क्या एक सरल रेखा यह बता सकती है कि कोई कितनी तेज़ी से दौड़ा या अपनी साँस लेने के लिए वह कब रुका?",
+        "marathi": "कल्पना करा की, तुम्ही एक शर्यत पाहत आहात—पण बाजूला उभे राहून जल्लोष करण्याऐवजी तुम्ही कागदावर प्रत्येक हालचालीची नोंद करत आहात.<br><br>एक साधी रेषा ही  एखादा धावपटू किती वेगाने धावतो किंवा तो श्वास घेण्यासाठी कधी थांबतो हे दाखवू शकते का?",
         "telugu": "దయచేసి మీ పరికరాన్ని తిప్పండి",
         "gujarati": "કલ્પના કરો કે તમે એક રેસ જોઈ રહ્યા છો—પરંતુ માત્ર બહારથી પ્રોત્સાહન આપવાને બદલે, તમે તેની દરેક ગતિને કાગળ પર નોંધી રહ્યા છો.<br><br>શું એક સાદી રેખા એ જણાવી શકે છે કે કોઈ કેટલી ઝડપથી દોડયું અથવા તેઓ શ્વાસ લેવા માટે ક્યારે રોકાયા? "
     },
@@ -22,7 +22,7 @@
         "index": 3,
         "title": "rotateMessage",
         "english": "Can a simple line reveal how fast someone ran or when they stopped to catch their breath?",
-        "hindi": "यह गतिविधि लैंडस्केप मोड में सबसे अच्छी तरह अनुभव की जाती है।",
+        "hindi": "क्या एक सरल रेखा यह बता सकती है कि कोई कितनी तेज़ी से दौड़ा या अपनी साँस लेने के लिए वह कब रुका?",
         "marathi": "ही क्रियाकलाप लँडस्केप मोडमध्ये सर्वोत्तम अनुभवली जाते.",
         "telugu": "ఈ కార్యాచరణ ల్యాండ్‌స్కేప్ మోడ్‌లో ఉత్తమంగా అనుభవించబడుతుంది.",
         "gujarati": "શું એક સાદી રેખા એ જણાવી શકે છે કે કોઈ કેટલી ઝડપથી દોડયું અથવા તેઓ શ્વાસ લેવા માટે ક્યારે રોકાયા?"
@@ -31,7 +31,7 @@
         "index": 4,
         "title": "loadingMessage",
         "english": "Click next to find out.",
-        "hindi": "",
+        "hindi": "आगे जानने के लिए नेक्स्ट पर क्लिक करें।",
         "marathi": "गेम लोड होत आहे...",
         "telugu": "గేమ్ లోడ్ అవుతోంది...",
         "gujarati": "જાણવા માટે આગલું પર ક્લિક કરો."
@@ -41,8 +41,8 @@
         "index": 5,
         "title": "closeGameTitle",
         "english": "● <indent=2em>Graphs help us show data in a simple visual form. A <b>distance-time graph</b> is a pictorial representation of motion of an object.</indent=2em><br>● <indent=2em>It shows <b>distance covered</b> by an object <b>with respect to time.</b></indent=2em><br>● <indent=2em>Time is shown on the x-axis and distance on the y-axis, starting from the origin (O).</indent=2em><br>● <indent=2em>We choose a suitable scale so that all values fit neatly on the graph.</indent=2em><br>● <indent=2em>Each pair of distance and time values is plotted as a point, and the points are joined to show the object’s motion.</indent=2em><br>● <indent=2em>The <b>steepness (slope) </b>of the graph tells us the speed of the object.</indent=2em>",
-        "hindi": "गेम बंद करें",
-        "marathi": "खेळ बंद करा",
+        "hindi": "● <indent=2em>ग्राफ़ हमें आँकड़ों को एक सरल और चित्रात्मक रूप में प्रस्तुत करने में मदद करते हैं। एक दूरी-समय ग्राफ़ किसी वस्तु की गति का चित्रात्मक प्रदर्शन है।</indent=2em><br>● <indent=2em>यह समय के सापेक्ष किसी वस्तु द्वारा तय की गई दूरी को दर्शाता है।</indent=2em><br>● <indent=2em>समय को x-अक्ष पर और दूरी को y-अक्ष पर, मूल बिंदु (O) से शुरू करते हुए दिखाया जाता है।</indent=2em><br>● <indent=2em>हम एक उपयुक्त स्केल (पैमाना) चुनते हैं ताकि सभी मान ग्राफ़ पर ठीक से अंकित हो सकें।</indent=2em><br>● <indent=2em>दूरी और समय के प्रत्येक युग्म को एक बिंदु के रूप में अंकित किया जाता है, और इन बिंदुओं को जोड़कर वस्तु की गति को दर्शाया जाता है।</indent=2em><br>● <indent=2em>ग्राफ़ का ढाल हमें वस्तु की चाल बताता है।</indent=2em>",
+        "marathi": "● <indent=2em>हे आलेख आपल्याला साध्या दृश्य स्वरूपात माहिती दर्शवण्यास मदत करतात. अंतर–वेळ आलेख हा वस्तूच्या गतीचे चित्रात्मक सादरीकरण आहे.</indent=2em><br>● <indent=2em>तो वेळेच्या अनुषंगाने वस्तूने पार केलेले अंतर दर्शवितो.</indent=2em><br>● <indent=2em>आलेखात वेळ X-अक्षावर आणि अंतर Y-अक्षावर दर्शविली जाते. आलेखाची सुरुवात आरंभ बिंदू (O) पासून होते.</indent=2em><br>● <indent=2em>आलेखावर सर्व मूल्य व्यवस्थित दिसण्यासाठी योग्य मापनमान (स्केल) निवडले जाते.</indent=2em><br>● <indent=2em>अंतर आणि वेळ यांची प्रत्येक जोडी ही आलेखावर बिंदू म्हणून दर्शविली जाते, आणि त्या बिंदूंना जोडून वस्तूची गती दर्शविली जाते.</indent=2em><br>● <indent=2em>आलेखाचा उतार हा आपल्याला वस्तूचा वेग दर्शवितो.</indent=2em>",
         "telugu": "గేమ్ మూసివేయండి",
         "gujarati": "● <indent=2em>આલેખ આપણને માહિતીને સરળ દ્રશ્ય સ્વરુપ દશાવવામાં મદદ કરે છે. <b>અંતર-સમયનો આલેખ</b> એ પદાર્થની ગતિની ચિત્રાત્મક રજૂઆત છે.</indent=2em><br>● <indent=2em>તે પદાર્થ દ્વારા સમયની સાપેક્ષમાં કાપેલું અંતર દશાવે છે.</indent=2em><br>● <indent=2em>ઊગમ િબંદુ (O) થી શરૂ કરીને, સમયને x-અક્ષ પર અને અંતરને y-અક્ષ પર દશાવવામાં આવે છે.</indent=2em><br>● <indent=2em>આપણે એક યોગ્ય પ્રમાણમાપ પસંદ કરીએ છીએ જેથી બધી કિંમતો આલેખ પર વ્યવસ્થિત રીતે સમાઈ શકે.</indent=2em><br>● <indent=2em>અંતર અને સમયની દરેક જોડને  બિંદુ તરીકે આલેખવામાં આવે છે, અને પદાર્થની ગતિ દશાવવા માટે આ  બિંદુઓને જોડવામાં આવે છે.</indent=2em><br>● <indent=2em>આલેખની તીવ્રતા અથવા ઢાળ આપણને પદાર્થની ઝડપ વિશે જણાવે છે.</indent=2em>"
     },
@@ -59,8 +59,8 @@
     "index": 7,
     "title": "setClockTo",
     "english": "X-Axis",
-    "hindi": "घड़ी को इस पर सेट करें:",
-    "marathi": "घड्याळ येथे सेट करा:",
+    "hindi": "X-अक्ष",
+    "marathi": "X-अक्ष",
     "telugu": "గడియారాన్ని దీనికి సెట్ చేయండి:",
     "gujarati": "X-અક્ષ"
   },
@@ -68,8 +68,8 @@
     "index": 8,
     "title": "howToPlayTitle",
     "english": "Y-Axis",
-    "hindi": "कैसे खेलें",
-    "marathi": "कसे खेळायचे",
+    "hindi": "Y-अक्ष",
+    "marathi": "Y-अक्ष",
     "telugu": "ఎలా ఆడాలి",
     "gujarati": "Y-અક્ષ"
   },
@@ -77,8 +77,8 @@
         "index": 9,
         "title": "clockTitle",
         "english": "Origin (O)",
-        "hindi": "इंटरैक्टिव घड़ी",
-        "marathi": "इंटरॅक्टिव घड्याळ",
+        "hindi": "मूल बिंदु (O)",
+        "marathi": "आरंभ बिंदू (O)",
         "telugu": "ఇంటరాక్టివ్ క్లాక్",
         "gujarati": "ઊગમ િબંદુ (O)"
     },
@@ -86,8 +86,8 @@
     "index": 10,
     "title": "clockDescription",
     "english": "A horizontal line on the graph that represents time, usually measured in seconds, minutes, or hours.",
-    "hindi": "समय निर्धारित करने के लिए सुइयों को घुमाएँ",
-    "marathi": "वेळ सेट करण्यासाठी काटे हलवा",
+    "hindi": "ग्राफ़ पर एक क्षैतिज रेखा जो समय को दर्शाती है। इसे सामान्यतः सेकंड, मिनट या घंटों में मापा जाता है।",
+    "marathi": "आलेखावरील आडवी रेषा ही वेळ दर्शविते. वेळ ही सामान्यतः सेकंद, मिनिटे किंवा तासांमध्ये  मोजली जाते.",
     "telugu": "సమయాన్ని సెట్ చేయడానికి ముల్లులను కదిలించండి",
     "gujarati": "આલેખ પરની એક આડી રેખા જે સમય દશાવે છે, જે સામાન્ય રીતે સેકન્ડ, મિનિટ કે કલાકમાં મપાય છે."
   },
@@ -95,8 +95,8 @@
     "index": 11,
     "title": "checkButton",
     "english": "A vertical line on the graph that shows the distance covered by an object, usually measured in metres or kilometres.",
-    "hindi": "जाँचें",
-    "marathi": "तपासा",
+    "hindi": "ग्राफ़ पर एक ऊर्ध्वाधर रेखा जो किसी वस्तु द्वारा तय की गई दूरी को दर्शाती है। इसे सामान्यतः मीटर या किलोमीटर में मापा जाता है।",
+    "marathi": "आलेखावरील उभी रेषा ही वस्तूने पार केलेले अंतर दर्शविते. अंतर हे सामान्यतः मीटर किंवा किलोमीटरमध्ये मोजले जाते.",
     "telugu": "తనిఖీ చేయండి",
     "gujarati": "આલેખ પરની એક ઊભી રેખા જે પદાર્થ દ્વારા કપાયેલું અંતર દશાવે છે, જે સામાન્ય રીતે મીટર કે કિલોમીટરમાં મપાય છે."
   },
@@ -104,8 +104,8 @@
     "index": 12,
     "title": "nextButton",
     "english": "The point where the x-axis and y-axis meet; it represents the starting position at time zero and distance zero.",
-    "hindi": "अगला",
-    "marathi": "पुढील",
+    "hindi": "वह बिंदु जहाँ X-अक्ष और Y-अक्ष एक-दूसरे को काटते हैं; यह शून्य समय और शून्य दूरी पर प्रारंभिक स्थिति को दर्शाता है।",
+    "marathi": "ज्या बिंदूवर X -अक्ष आणि Y -अक्ष एकमेकांना छेदतात तो बिंदू म्हणजे आरंभ बिंदू होय. हा बिंदू वेळ शून्य आणि अंतर शून्य असलेली प्रारंभिक स्थिती दर्शवितो.",
     "telugu": "తదుపరి",
     "gujarati": "તે  બિંદુ જ્યાં x-અક્ષ અને y-અક્ષ એકબીજાને છેદે છે; તે સમય શૂન્ય અને અંતર શૂન્ય પરની પ્રારંભિક સ્થિ િત દશાવે છે."
   },
@@ -122,8 +122,8 @@
     "index": 14,
     "title": "feedbackIncorrect",
     "english": "Click on the arrow to draw x-axis.",
-    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
-    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "hindi": "x-अक्ष खींचने के लिए तीर पर क्लिक करें।",
+    "marathi": "X-अक्ष काढण्यासाठी बाणावर क्लिक करा.",
     "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
     "gujarati": "X-અક્ષ દોરવા માટે તીર પર ક્લિક કરો."
   },
@@ -131,8 +131,8 @@
     "index": 15,
     "title": "feedbackIncorrectAMPM",
     "english": "Click on the arrow to draw y-axis.",
-    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
-    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "hindi": "y-अक्ष खींचने के लिए तीर पर क्लिक करें।",
+    "marathi": "Y-अक्ष काढण्यासाठी बाणावर क्लिक करा.",
     "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
     "gujarati": "Y-અક્ષ દોરવા માટે તીર પર ક્લિક કરો."
   },
@@ -140,8 +140,8 @@
     "index": 16,
     "title": "timeOfDayMorning",
     "english": "Click on the Show scale button",
-    "hindi": "सुबह",
-    "marathi": "सकाळ",
+    "hindi": "स्केल दिखाएँ बटन पर क्लिक करें",
+    "marathi": "स्केल दाखवा या बटणावर क्लिक करा.",
     "telugu": "ఉదయం",
     "gujarati": "માપપટ્ટી બતાવો બટન પર ક્લિક કરો."
   },
@@ -149,8 +149,8 @@
     "index": 17,
     "title": "timeOfDayAfternoon",
     "english": "Drag the time slider to observe the motion of the car.",
-    "hindi": "दोपहर",
-    "marathi": "दुपार",
+    "hindi": "कार की गति देखने के लिए टाइम स्लाइडर को ड्रैग करें।",
+    "marathi": "गाडीच्या गतीचे निरीक्षण करण्यासाठी वेळेचा स्लायडर ओढा.",
     "telugu": "మధ్యాహ్నం",
     "gujarati": "કારની ગતિનું અવલોકન કરવા માટે સમય સ્લાઇડરને ખેંચો. "
   },
@@ -158,8 +158,8 @@
     "index": 18,
     "title": "timeOfDayEvening",
     "english": "Click next to understand the motion of the car.",
-    "hindi": "शाम",
-    "marathi": "संध्याकाळ",
+    "hindi": "कार की गति को समझने के लिए नेक्स्ट पर क्लिक करें।",
+    "marathi": "गाडीची गती समजून घेण्यासाठी पुढील या बटणावर क्लिक करा.",
     "telugu": "సాయంత్రం",
     "gujarati": "કારની ગતિને સમજવા માટે આગલું પર ક્લિક કરો."
   },
@@ -167,8 +167,8 @@
     "index": 19,
     "title": "timeOfDayNight",
     "english": "From points A to B, the car is moving forward with a constant speed. The graph is a straight line with a slope.",
-    "hindi": "रात",
-    "marathi": "रात्र",
+    "hindi": "बिंदु A से B तक, कार एक नियत चाल से आगे बढ़ रही है। इसका ग्राफ़ एक ढाल वाली सरल रेखा है।",
+    "marathi": "A पासून B बिंदूपर्यंत, गाडी स्थिर वेगाने पुढे जात आहे. आलेख ही एक सरळ रेषा आहे जिला उतार आहे.",
     "telugu": "రాత్రి",
     "gujarati": "બિંદુ A થી B સુધી, કાર અચળ ઝડપથી આગળ વધી રહી છે. આલેખ ઢાળવાળી સીધી રેખા છે."
   },
@@ -176,8 +176,8 @@
     "index": 20,
     "title": "completeTitle",
     "english": "From points B to C, the car is at rest. The graph is a straight line parallel to the x-axis. ",
-    "hindi": "✨आप एक टाइम निंजा हैं!✨",
-    "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+    "hindi": "बिंदु B से C तक, कार विराम अवस्था में है। ग्राफ़ x-अक्ष के समांतर एक सरल रेखा है।",
+    "marathi": "B पासून C बिंदूपर्यंत, गाडी स्थिर आहे. आलेख X -अक्षाला समांतर असलेली सरळ रेषा दर्शवितो.",
     "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
     "gujarati": "બિંદુ B થી C સુધી, કાર સ્થિર સ્થિ િતમાં છે. આલેખ એ x-અક્ષની સમાંતર સીધી રેખા છે."
   },
@@ -185,8 +185,8 @@
     "index": 21,
     "title": "completeMessage",
     "english": "From points C to D, the car is moving forward; however, the speed is not constant. The graph shows a curved line.",
-    "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
-    "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+    "hindi": "बिंदु C से D तक, कार आगे की ओर गति कर रही है; हालाँकि, चाल नियत नहीं है। ग्राफ़ एक वक्र रेखा दर्शाता है।",
+    "marathi": "C पासून D बिंदूपर्यंत, गाडी पुढे जात आहे; परंतु वेग स्थिर नाही. आलेखात वक्र रेषा दिसते.",
     "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
     "gujarati": "બિંદુ C થી D સુધી, કાર આગળ વધી રહી છે; પરંતુ તેની ઝડપ અચળ નથી. આલેખ વક્ર રેખા દશાવે છે."
   },
@@ -194,26 +194,26 @@
     "index": 22,
     "title": "statFirstTry",
     "english": "Click reset to repeat the activity or click the menu for more",
-    "hindi": "पहली कोशिश में सही",
-    "marathi": "पहिल्या प्रयत्नात बरोबर",
+    "hindi": "क्रियाकलाप को दोहराने के लिए रीसेट पर क्लिक करें या अधिक जानकारी के लिए मेन्यू पर क्लिक करें।",
+    "marathi": "क्रिया पुन्हा करण्यासाठी रिसेट या बटणावर क्लिक करा किंवा अधिक माहितीसाठी मेनू वर क्लिक करा.",
     "telugu": "మొదటి ప్రయత్నంలో సరి",
     "gujarati": "પ્રવૃિત્ત ફરીથી કરવા માટે રીસેટ પર ક્લિક કરો અથવા વધુ માટે મેનૂ પર ક્લિક કરો."
   },
   {
     "index": 23,
     "title": "A ray detected in the direction",
-    "english": "Practice",
-    "hindi": "सटीकता",
-    "marathi": "अचूकता",
-    "telugu": "ఖచ్చితత్వం",
-    "gujarati": "પ્રેક્ટિસ"
+   "english": "Practice",
+            "hindi": "प्रैक्टिस",
+            "marathi": "सराव",
+            "telugu": "",
+            "gujarati": "પ્રેક્ટિસ"
   },
   {
     "index": 24,
     "title": "playAgainTitle",
     "english": "The graph shows the motion of a car. The straight line suggests that _____",
-    "hindi": "फिर से खेलें",
-    "marathi": "पुन्हा खेळा",
+    "hindi": "ग्राफ एक कार की गति को दर्शाता है। सीधी रेखा यह संकेत करती है कि _____",
+    "marathi": "आलेखात कारची  गती दाखवली आहे. यामध्ये सरळ रेषा दर्शविते की _____.",
     "telugu": "మళ్లీ ఆడండి",
     "gujarati": "આલેખ એક કારની ગતિ દશાવે છે. સીધી રેખા સૂચવે છે કે _____ "
   },
@@ -230,8 +230,8 @@
     "index": 26,
     "title": "tutorialDescription",
     "english": "The car is not moving at all",
-    "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
-    "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
+    "hindi": "कार गति नहीं कर रही है",
+    "marathi": "कार अजिबात हलत नाही.",
     "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
     "gujarati": "કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે)."
   },
@@ -239,8 +239,8 @@
     "index": 27,
     "title": "tutorialStep1",
     "english": "The car is moving with a changing speed",
-    "hindi": "प्रश्न में समय देखें।",
-    "marathi": "प्रश्नातील वेळ पहा.",
+    "hindi": "कार एक परिवर्ती चाल से गति कर रही है",
+    "marathi": "कार बदलत्या वेगाने धावत आहे.",
     "telugu": "ప్రశ్నలో సమయం చూడండి.",
     "gujarati": "કાર બદલાતી ઝડપ સાથે ગતિ કરી રહી છે."
   },
@@ -248,8 +248,8 @@
         "index": 28,
         "title": "tutorialStep2",
         "english": "● <indent=2em>A distance-time graph helps us understand how far something has moved over time.</indent><br>● <indent=2em>Time is shown on the x-axis, and distance is on the y-axis.</indent><br>● <indent=2em>A straight-line graph with a positive slope indicates that the object is moving at a constant speed.</indent><br>● <indent=2em>If the line is curved or uneven, the speed is changing. </indent><br>● <indent=2em>A straight line parallel to the x-axis indicates the object is at rest.</indent><br>● <indent=2em>Choosing the right scale on the graph is like selecting the right zoom level on a map—it helps us see the journey clearly without confusion.</indent>",
-        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
-        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "hindi": "● <indent=2em>दूरी-समय ग्राफ़ हमें यह समझने में मदद करता है कि समय के साथ किसी वस्तु ने कितनी दूरी तय की है।</indent><br>● <indent=2em>समय को x-अक्ष पर और दूरी को y-अक्ष पर दर्शाया जाता है।</indent><br>● <indent=2em>एक धनात्मक ढाल (slope) वाली सरल रेखा यह दर्शाती है कि वस्तु एकसमान चाल से गति कर रही है।</indent><br>● <indent=2em>यदि रेखा घुमावदार या असमान है, तो इसका अर्थ है कि चाल बदल रही है।</indent><br>● <indent=2em>x-अक्ष के समांतर एक सरल रेखा यह दर्शाती है कि वस्तु विराम अवस्था में है (यानी वह चल नहीं रही है)।</indent><br>● <indent=2em>ग्राफ़ पर सही पैमाना (scale) चुनना किसी मानचित्र पर सही 'ज़ूम लेवल' चुनने जैसा है—यह हमें बिना किसी भ्रम के यात्रा को स्पष्ट रूप से देखने में मदद करता है।</indent>",
+        "marathi": "● <indent=2em>अंतर–वेळ आलेख हा आपल्याला वेळेनुसार एखाद्या वस्तूने किती अंतर पार केले आहे हे समजण्यास मदत करतो.</indent><br>● <indent=2em>आलेखात वेळ ही X-अक्षावर आणि अंतर Y-अक्षावर दर्शविली जाते.</indent><br>● <indent=2em>उतार असलेली सरळ रेषा असलेला आलेख दर्शवितो की, वस्तू समान वेगाने (समान गतीने) चालत आहे.</indent><br>● <indent=2em>रेषा वक्र किंवा असमान असल्यास वस्तूचा वेग बदलतो असे दिसते</indent><br>● <indent=2em>X-अक्षाला समांतर असलेली सरळ रेषा वस्तू स्थिर स्थितीत आहे हे दर्शविते.</indent><br>● <indent=2em>आलेखावर योग्य स्केल निवडणे म्हणजे नकाशामध्ये योग्य प्रमाण निवडण्यासारखे आहे, यामुळे संपूर्ण प्रवास स्पष्टपणे आणि कोणताही गोंधळ न होता समजतो.</indent>",
         "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
         "gujarati": "● <indent=2em>અંતર-સમયનો આલેખ આપણને એ સમજવામાં મદદ કરે છે કે સમયની સાથે કોઈ પદાર્થ કેટલો દૂર ગયો છે.</indent><br>● <indent=2em>આલેખમાં સમય x-અક્ષ પર અને અંતર y-અક્ષ પર દશાવવામાં આવે છે.</indent><br>● <indent=2em>ધન ઢાળવાળી સીધી રેખાનો આલેખ સૂચવે છે કે પદાર્થ અચળ ઝડપથી ગતિ કરી રહ્યો છે.</indent><br>● <indent=2em>જો આલેખની રેખા વક્ર  અથવા અસમાન હોય, તો તેનો અર્થ છે કે ઝડપ બદલાઈ રહી છે.</indent><br>● <indent=2em>x-અક્ષને સમાંતર સીધી રેખા સૂચવે છે કે પદાર્થ સ્થિર છે.</indent><br>● <indent=2em>આલેખ પર યોગ્ય પ્રમાણમાપ પસંદ કરવું એ નકશા પર યોગ્ય ઝૂમ લેવલ પસંદ કરવા જેવું છે—તે આપણને ગૂંચવણ વગર મુસાફરીને સ્પષ્ટ રીતે જોવામાં મદદ કરે છે.</indent>"
     },
@@ -257,44 +257,44 @@
     "index": 29,
     "title": "tutorialStep3",
     "english": "The car is moving with constant speed",
-    "hindi": "दृश्य को दिन से रात में बदलते हुए देखें!",
-    "marathi": "दृश्य दिवसापासून रात्रीत बदलताना पहा!",
+    "hindi": "कार एक नियत चाल से गति कर रही है",
+    "marathi": "कार समान वेगाने धावत आहे.",
     "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
     "gujarati": "કાર અચળ ઝડપે ગતિ કરી રહી છે. "
   },
   {
-                "index": 145,
+                "index": 30,
                 "title": "Quiz Q1 Correct Feedback",
                 "english": "Correct! A straight line with a slope on a distance-time graph indicates uniform motion, meaning the object is moving with constant speed.",
-                "hindi": "",
-                "marathi": "",
+                "hindi": "सही! दूरी-समय ग्राफ पर ढाल वाली सीधी रेखा एकसमान गति को दर्शाती है, अर्थात वस्तु नियत चाल से गति कर रही है।",
+                "marathi": "बरोबर! अंतर-वेळ आलेखातील उतार असलेली सरळ रेषा ही समान गती दर्शवते, म्हणजेच वस्तू समान वेगाने चालत आहे.",
                 "telugu": "",
-                "gujarati": "સાચું! અંતર-સમયના આલેખમાં ઢાળવાળી સુરેખા નિય િમત ગતિ  સૂચવે છે, જેનો અર્થ છે કે પદાર્થ અચળ ઝડપે ગતિ કરી રહ્યો છે."
+                "gujarati": "સાચું! અંતર-સમયના આલેખમાં ઢાળવાળી સીધી રેખા નિય િમત ગતિ  સૂચવે છે, જેનો અર્થ છે કે પદાર્થ અચળ ઝડપે ગતિ કરી રહ્યો છે."
 },
             {
-                "index": 146,
+                "index": 31,
                 "title": "Quiz Q1 Incorrect Feedback",
                 "english": "Incorrect! A straight line with a slope on a distance-time graph indicates uniform motion, meaning the object is moving with constant speed.",
-                "hindi": "",
-                "marathi": "",
+                "hindi": "गलत! दूरी-समय ग्राफ पर ढाल वाली सीधी रेखा एकसमान गति को दर्शाती है, अर्थात वस्तु नियत चाल से गति कर रही है।",
+                "marathi": "चूक! अंतर-वेळ आलेखातील उतार असलेली सरळ रेषा ही समान गती  दर्शवते, म्हणजेच वस्तू समान वेगाने चालत आहे.",
                 "telugu": "",
-                "gujarati": "ખોટું! અંતર-સમયના આલેખમાં ઢાળવાળી સુરેખા નિય િમત ગતિ સૂચવે છે, જેનો અર્થ છે કે પદાર્થ અચળ ઝડપે ગતિ કરી રહ્યો છે."
+                "gujarati": "ખોટું! અંતર-સમયના આલેખમાં ઢાળવાળી સીધી રેખા નિય િમત ગતિ સૂચવે છે, જેનો અર્થ છે કે પદાર્થ અચળ ઝડપે ગતિ કરી રહ્યો છે."
             },
   {
     "index": 32,
     "title": "Show Scale",
     "english": "The graph shows the motion of a car. The straight line parallel to x-aixs suggests that _____",
-    "hindi": "हाँ",
-    "marathi": "होय",
+    "hindi": " ग्राफ एक कार की गति को दर्शाता है। x-अक्ष के समानांतर सीधी रेखा यह संकेत करती है कि _____",
+    "marathi": "आलेखात कारची गती दाखवली आहे. x-अक्षाला समांतर असलेली सरळ रेषा दर्शविते की _____",
     "telugu": "అవును",
-    "gujarati": "આલેખ એક કારની ગતિ દશાવે છે. X-અક્ષને સમાંતર સુરેખા સૂચવે છે કે _____"
+    "gujarati": "આલેખ એક કારની ગતિ દશાવે છે. X-અક્ષને સમાંતર સીધી રેખા સૂચવે છે કે _____"
   },
   {
     "index": 33,
     "title": "Hide Scale",
     "english": "Hide Scale",
-    "hindi": "नहीं",
-    "marathi": "नाही",
+    "hindi": "स्केल छुपाएँ",
+    "marathi": "स्केल लपवा",
     "telugu": "కాదు",
     "gujarati": "માપપટ્ટી છુપાવો"
   },
@@ -302,8 +302,8 @@
     "index": 34,
     "title": "languageSelectTitle",
     "english": "Time (s)",
-    "hindi": "भाषा चुनें",
-    "marathi": "भाषा निवडा",
+    "hindi": "समय (सेकंड)",
+    "marathi": "वेळ (सेकंदात)",
     "telugu": "భాషను ఎంచుకోండి",
     "gujarati": "સમય (s)"
   },
@@ -311,8 +311,8 @@
     "index": 35,
     "title": "langPopupTitle",
     "english": "Distance vs Time Graph",
-    "hindi": "अपनी भाषा चुनें",
-    "marathi": "तुमची भाषा निवडा",
+    "hindi": "दूरी–समय ग्राफ",
+    "marathi": "अंतर-वेळ आलेख",
     "telugu": "మీ భాషను ఎంచుకోండి",
     "gujarati": "અંતર વિરુદ્ધ સમયનો આલેખ"
   },
@@ -320,8 +320,8 @@
     "index": 36,
     "title": "langPopupSubtitle",
     "english": "Submit",
-    "hindi": "ऐप में इस्तेमाल करने के लिए भाषा चुनें।",
-    "marathi": "अॅपमध्ये वापरण्यासाठी भाषा निवडा.",
+    "hindi": "सबमिट",
+    "marathi": "सबमिट",
     "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
     "gujarati": "સબમિટ"
   },
@@ -338,8 +338,8 @@
         "index": 38,
         "title": "nextButton",
         "english": "Time(Second)",
-        "hindi": "अगला",
-        "marathi": "पुढील",
+        "hindi": "समय (सेकंड)",
+        "marathi": "वेळ (सेकंदात)",
         "telugu": "తదుపరి",
         "gujarati": "સમય (સેકન્ડમાં)"
     },
@@ -347,8 +347,8 @@
         "index": 39,
         "title": "feedbackCorrect",
         "english": "Distance from the starting point (m)",
-        "hindi": "🎉 बहुत बढ़िया काम!",
-        "marathi": "🎉 उत्कृष्ट कार्य!",
+        "hindi": "प्रारंभिक बिंदु से दूरी (मीटर)",
+        "marathi": "आरंभ बिंदूपासून अंतर (मीटरमध्ये)",
         "telugu": "🎉 అద్భుతమైన పని!",
         "gujarati": "શરૂઆતના  બિંદુથી અંતર (મીટરમાં)"
     },
@@ -356,8 +356,8 @@
     "index": 40,
     "title": "feedbackIncorrect",
     "english": "Ok",
-    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
-    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "hindi": "ओके",
+    "marathi": "ओके",
     "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
     "gujarati": "બરાબર"
   },
@@ -365,8 +365,8 @@
     "index": 41,
     "title": "feedbackIncorrectAMPM",
     "english": "Time (in minutes)",
-    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
-    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "hindi": "समय (मिनट में)",
+    "marathi": "वेळ (मिनिटांत)",
     "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
     "gujarati": "સમય (મિનિટમાં)"
   },
@@ -374,8 +374,8 @@
     "index": 42,
     "title": "timeOfDayMorning",
     "english": "Time (in minutes)",
-    "hindi": "सुबह",
-    "marathi": "सकाळ",
+    "hindi": "समय (मिनट में)",
+    "marathi": "वेळ (मिनिटांत)",
     "telugu": "ఉదయం",
     "gujarati": "સમય (મિનિટમાં)."
   },
@@ -383,8 +383,8 @@
     "index": 43,
     "title": "timeOfDayAfternoon",
     "english": "Distance (in km)",
-    "hindi": "दोपहर",
-    "marathi": "दुपार",
+    "hindi": "दूरी (किलोमीटर में)",
+    "marathi": "अंतर (किलोमीटरमध्ये)",
     "telugu": "మధ్యాహ్నం",
     "gujarati": "અંતર (કિલોમીટરમાં)"
   },
@@ -392,8 +392,8 @@
     "index": 44,
     "title": "In front of the mirror",
     "english": "Calculation",
-    "hindi": "शाम",
-    "marathi": "संध्याकाळ",
+    "hindi": "गणना",
+    "marathi": "गणना",
     "telugu": "సాయంత్రం",
     "gujarati": "ગણતરી"
   },
@@ -401,8 +401,8 @@
         "index": 45,
         "title": "timeOfDayNight",
         "english": "Distance",
-        "hindi": "रात",
-        "marathi": "रात्र",
+        "hindi": "दूरी",
+        "marathi": "अंतर",
         "telugu": "రాత్రి",
         "gujarati": "અંતર"
     },
@@ -410,8 +410,8 @@
     "index": 46,
     "title": "completeTitle",
     "english": "Time",
-    "hindi": "✨आप एक टाइम निंजा हैं!✨",
-    "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+    "hindi": "समय",
+    "marathi": "वेळ",
     "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
     "gujarati": "સમય"
   },
@@ -419,17 +419,17 @@
     "index": 47,
     "title": "completeMessage",
     "english": "Show Scale",
-    "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
-    "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+    "hindi": "स्केल दिखाएँ",
+    "marathi": "स्केल दाखवा",
     "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
     "gujarati": "માપપટ્ટી બતાવો"
   },
     {
         "index": 48,
-        "title": "statFirstTry",
-        "english": "For the motion of the car, the scales are given as , <br>X-axis : 1 unit = 1 second <br>Y-axis = 1 unit = 5 metre",
-        "hindi": "पहली कोशिश में सही",
-        "marathi": "पहिल्या प्रयत्नात बरोबर",
+        "title": "For the motion of the car, the scales are given as , <br>X-axis : 1 unit = 1 second <br>Y-axis : 1 unit = 5 metre",
+        "english": "For the motion of the car, the scales are given as , <br>X-axis : 1 unit = 1 second <br>Y-axis : 1 unit = 5 metre",
+        "hindi": "कार की गति के लिए दिए गए स्केल इस प्रकार हैं —<br>X-अक्ष : 1 इकाई = 1 सेकंड <br>Y-अक्ष : 1 इकाई = 5 मीटर",
+        "marathi": "गाडीच्या गतीसाठी स्केल पुढीलप्रमाणे दिले आहेत :<br>X-अक्ष : 1 एकक = 1 सेकंद<br>Y-अक्ष : 1 एकक = 5 मीटर",
         "telugu": "మొదటి ప్రయత్నంలో సరి",
         "gujarati": "કારની ગતિ માટે પ્રમાણમાપ નીચે મુજબ આપેલ છે. <br>X-અક્ષ : 1 એકમ = 1 સેકન્ડ<br>Y-અક્ષ : 1 એકમ = 5 મીટર"
     },
@@ -437,19 +437,19 @@
     "index": 49,
     "title": "statAccuracy",
     "english": "Correct! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
-    "hindi": "सटीकता",
-    "marathi": "अचूकता",
+    "hindi": "सही! ग्राफ में x-अक्ष के समानांतर सीधी रेखा यह दर्शाती है कि कार गति नहीं कर रही है, क्योंकि तय की गई दूरी समान रहती है।",
+    "marathi": "बरोबर! आलेखात x-अक्षाला समांतर असलेली  सरळ रेषा दर्शविते की, कार अजिबात हलत नाही, कारण कापलेले अंतर बदलत नाही.",
     "telugu": "ఖచ్చితత్వం",
-    "gujarati": "સાચું! આલેખમાં, X-અક્ષને સમાંતર સુરેખા સૂચવે છે કે કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે), કારણ કે કાપેલું અંતર એકસમાન રહે છે."
+    "gujarati": "સાચું! આલેખમાં, X-અક્ષને સમાંતર સીધી રેખા સૂચવે છે કે કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે), કારણ કે કાપેલું અંતર એકસમાન રહે છે."
   },
   {
     "index": 50,
     "title": "playAgainTitle",
     "english": "Incorrect! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
-    "hindi": "फिर से खेलें",
-    "marathi": "पुन्हा खेळा",
+    "hindi": "गलत! ग्राफ में x-अक्ष के समानांतर सीधी रेखा यह दर्शाती है कि कार गति नहीं कर रही है, क्योंकि तय की गई दूरी समान रहती है।",
+    "marathi": "चूक! आलेखात x-अक्षाला समांतर असलेली  सरळ रेषा दर्शविते की, कार अजिबात हलत नाही, कारण कापलेले अंतर बदलत नाही.",
     "telugu": "మళ్లీ ఆడండి",
-    "gujarati": "ખોટું! આલેખમાં, X-અક્ષને સમાંતર સુરેખા સૂચવે છે કે કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે), કારણ કે કાપેલું અંતર એકસમાન રહે છે."
+    "gujarati": "ખોટું! આલેખમાં, X-અક્ષને સમાંતર સીધી રેખા સૂચવે છે કે કાર બિલકુલ ગતિ કરતી નથી (સ્થિર છે), કારણ કે કાપેલું અંતર એકસમાન રહે છે."
   },
   {
     "index": 51,
@@ -464,7 +464,7 @@
         "index": 52,
         "title": "shaving mirror",
         "english": "Click next to learn more about it",
-        "hindi": "एक इंटरैक्टिव घड़ी के साथ समय बताना सीखें!",
+        "hindi": "इसके बारे में और जानने के लिए नेक्स्ट पर क्लिक करें",
         "marathi": "एका इंटरॅक्टिव घड्याळाने वेळ सांगायला शिका!",
         "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
         "gujarati": "તેના વિશે વધુ જાણવા માટે આગલુંં પર ક્લિક કરો."
@@ -473,8 +473,8 @@
         "index": 53,
         "title": "tutorialStep1",
         "english": "(1 min , 1 km)",
-        "hindi": "प्रश्न में समय देखें।",
-        "marathi": "प्रश्नातील वेळ पहा.",
+        "hindi": "(1 मिनट , 1 किमी)",
+        "marathi": "(1 मिनिट, 1 किमी)",
         "telugu": "ప్రశ్నలో సమయం చూడండి.",
         "gujarati": "(1  મિનિટ , 1  કિમી)"
     },
@@ -482,8 +482,8 @@
         "index": 54,
         "title": "tutorialStep2",
         "english": "(2 min , 2 km)",
-        "hindi": "मिलान करने के लिए घंटे और मिनट की सुइयों को खींचें।",
-        "marathi": "जुळण्यासाठी तास आणि मिनिट काटे ड्रॅग करा.",
+        "hindi": "(2 मिनट , 2 किमी)",
+        "marathi": "(2 मिनिटे, 2 किमी)",
         "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
         "gujarati": "(2  મિનિટ , 2  કિમી)"
     },
@@ -509,10 +509,10 @@
     "index": 57,
     "title": "closeConfirmMessage",
     "english": "Let us explore",
-    "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
-    "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
-    "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
-    "gujarati": "ચાલો આપણે શોધીએ"
+    "hindi": "आइए जानें",
+"marathi": "अधिक जाणून घेऊ या.",
+"telugu": "మనం అన్వేషిద్దాం",
+"gujarati": "ચાલો તપાસ કરીએ"
   },
   {
     "index": 58,
@@ -590,19 +590,19 @@
     "index": 66,
     "title": "langPopupSubtitle",
     "english": "Labels",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "લેબલ્સ"
+    "hindi": "लेबल ",
+"marathi": "लेबल्स",
+"telugu": "లేబల్స్",
+"gujarati": "લેબલ્સ"
   },
     {
     "index": 67,
     "title": "langPopupSubtitle",
     "english": "Quiz",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "પ્રશ્નોત્તરી"
+    "hindi": "प्रश्नोत्तरी",
+"marathi": "प्रश्नमंजुषा",
+"telugu": "క్విజ్",
+"gujarati": "પ્રશ્નોત્તરી"
   },
   {
     "index": 68,
@@ -617,10 +617,10 @@
     "index": 69,
     "title": "langPopupSubtitle",
     "english": "Summary",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "સારાંશ"
+    "hindi": "सारांश",
+"marathi": "सारांश",
+"telugu": "సారాంశం",
+"gujarati": "સારાંશ"
   },
    {
     "index": 70,
@@ -635,19 +635,19 @@
     "index": 71,
     "title": "langPopupSubtitle",
     "english": "Question",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "પ્રશ્ન"
+    "hindi": "प्रश्न",
+"marathi": "प्रश्न",
+"telugu": "ప్రశ్న",
+"gujarati": "પ્રશ્ન"
   },
    {
     "index": 72,
     "title": "langPopupSubtitle",
     "english": "Continue",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "ચાલુ રાખો"
+"hindi": "जारी रखें",
+"marathi": "सुरू ठेवा",
+"telugu": "కొనసాగించు",
+"gujarati": "ચાલુ રાખો"
   },
    {
     "index": 73,
@@ -725,28 +725,28 @@
     "index": 81,
     "title": "langPopupSubtitle",
     "english": "Accuracy",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "ચોકસાઈ"
+    "hindi": "सटीकता",
+"marathi": "अचूकता",
+"telugu": "ఖచ్చితత్వం",
+"gujarati": "ચોકસાઈ"
   },
   {
     "index": 82,
     "title": "langPopupSubtitle",
     "english": "Incorrect",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "ખોટું"
+    "hindi": "गलत",
+"marathi": "चूक",
+"telugu": "",
+"gujarati": "ખોટું"
   },
   {
     "index": 83,
     "title": "langPopupSubtitle",
     "english": "Correct",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "સાચું"
+    "hindi": "सही",
+"marathi": "बरोबर",
+"telugu": "",
+"gujarati": "સાચું"
   },
   {
     "index": 84,
@@ -788,8 +788,8 @@
     "index": 88,
     "title": "Click on the Store data button to record the observation",
     "english": "Reset",
-    "hindi": "",
-    "marathi": "",
+    "hindi": "रीसेट",
+    "marathi": "रीसेट",
     "telugu": "",
     "gujarati": "રીસેટ"
   },
@@ -1049,8 +1049,8 @@
     "index": 118,
     "title": "Next",
     "english": "Next",
-    "hindi": "",
-    "marathi": "",
+    "hindi": "नेक्स्ट",
+    "marathi": "पुढील",
     "telugu": "",
     "gujarati": "આગલું"
   },
@@ -1166,10 +1166,10 @@
     "index": 131,
     "title": "Introduction",
     "english": "Introduction",
-    "hindi": "",
-    "marathi": "",
-    "telugu": "",
-    "gujarati": "પરિચય"
+    "hindi": "परिचय",
+"marathi": "परिचय ",
+"telugu": "",
+"gujarati": "પરિચય"
   },
   {
     "index": 132,

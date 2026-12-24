@@ -1,10 +1,27 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
-using UnityEngine;
-using IndianFontCorrector;
 using System.Text.RegularExpressions;
+using IndianFontCorrector;
+using UnityEngine;
 public class GujrathiConverter : Converter
 {
+    private List<string> ignoreWords = new List<string>()
+    {
+
+    };
+
+    private Dictionary<string, string> customReplacements = new Dictionary<string, string>()
+    {
+         { "હૃ", "\uE88D" },
+         { "ઈં", "\uE87F" },
+         { "રૂ", "\uE88C" },
+         { "રુ", "\uE88B" },
+         { "શ્ચિ", "\uE942\uE851" },
+         { "ત્ત્", "\uE860" },
+         { "ત્ત", "\uE843" },
+         { "ર્બો", "\uE6F7\uE877" }
+    };
+
     public override bool Init()
     {
         Language = Language.Gujrathi;
@@ -15,39 +32,54 @@ public class GujrathiConverter : Converter
         // Normalize to ensure combining marks order is consistent for shaping
         string Value = text == null ? string.Empty : text.Normalize(System.Text.NormalizationForm.FormC);
 
-
-
-
+        // Handle special conjuncts with "રુ" vowel sign
+        // "ધ્" + "રુ"  -> custom ligature for "ધ્રુ"
         if (Value.Contains("ધ્") && Value.Contains("રુ"))
         {
-            int appendValue = System.Convert.ToInt32("E7AA", 16); // Unicode for ligature combined form of ધ + ર (adjust if needed)
+            int appendValue = System.Convert.ToInt32("E7AA", 16); // PUA for "ધ્રુ" in this font
             string AppendString = System.Convert.ToChar(appendValue).ToString();
 
-            // Replace the substring "ધ્" + "રુ" with the combined character string "ધ્રુ"
             Value = Value.Replace("ધ્" + "રુ", AppendString);
         }
 
-        // if (Value.Contains("જ") && Value.Contains("ી"))
-        // {
-        //     Debug.Log("Rushi3");
-        //     int appendValue = System.Convert.ToInt32("E7AB", 16); // Your font’s private code for "જી"
-        //     string AppendString = System.Convert.ToChar(appendValue).ToString();
+        // "દ્" + "રુ"  -> custom ligature for "દ્રુ"
+        // This mirrors the "ધ્રુ" rule above, using the adjacent PUA code the font maps for "દ્રુ".
+        if (Value.Contains("દ્") && Value.Contains("રુ"))
+        {
+            int appendValue = System.Convert.ToInt32("E7A9", 16); // PUA for "દ્રુ" in this font
+            string AppendString = System.Convert.ToChar(appendValue).ToString();
 
-        //     // Join "જ" + optional whitespace + "ી" into one ligature
-        //     Value = Value.Replace("જ\u00A0ી", AppendString); // NBSP
-        //     Value = Value.Replace("જ \u0AC0", AppendString); // space + U+0AC0
-        //     Value = Value.Replace("જી", AppendString); // already adjacent
-        // }
+            Value = Value.Replace("દ્" + "રુ", AppendString);
+        }
 
-        // if (Value.Contains("\u0A9C\u0AC0")) // જ + ◌ી
-        // {
-        //     Debug.Log("Rushi3");
-        //     Value = Value.Replace("\u0A9C\u0AC0", "\u0AAE"); // Replace with custom glyph if font mapped
-        // }
+        // Protect ignored words specifically for customReplacements
+        Dictionary<string, string> protectedWords = new Dictionary<string, string>();
+        int placeholderCount = 0;
+        foreach (string word in ignoreWords)
+        {
+            if (!string.IsNullOrEmpty(word) && Value.Contains(word))
+            {
+                string placeholder = $"__IGN_{placeholderCount++}__";
+                protectedWords[placeholder] = word;
+                Value = Value.Replace(word, placeholder);
+            }
+        }
 
+        // Apply custom replacements with TMPro font tag
+        foreach (var kvp in customReplacements)
+        {
+            if (Value.Contains(kvp.Key))
+            {
+                string replacement = $"<font=\"soGUJ010 SDF\">{kvp.Value}</font>";
+                Value = Value.Replace(kvp.Key, replacement);
+            }
+        }
 
-
-
+        // Restore protected words
+        foreach (var kvp in protectedWords)
+        {
+            Value = Value.Replace(kvp.Key, kvp.Value);
+        }
 
 
 
@@ -475,6 +507,14 @@ public class GujrathiConverter : Converter
             Value = Value.Replace("રુ", AppendString);
         }
 
+        // if (Value.Contains("રૂ"))
+        // {
+        //     int appendValue = System.Convert.ToInt32("E88B", 16);
+        //     string AppendString = System.Convert.ToChar(appendValue).ToString();
+
+        //     Value = Value.Replace("રૂ", AppendString);
+        // }
+
         // if (Value.Contains("જી"))
         // {
         //     int appendValue = System.Convert.ToInt32("E891", 16); // Replace E891 with correct mapping from your font
@@ -821,6 +861,19 @@ public class GujrathiConverter : Converter
         }
         catch { }
 
+        // Last: remove exactly one plain/NBSP space immediately before "િબં" only
+        try
+        {
+            int beforeLen9 = Value.Length;
+            // "િ" (U+0ABF) + "બ" (U+0AAC) + "ં" (U+0A82)
+            Value = Regex.Replace(Value, "[\u0020\u00A0](\u0ABF\u0AAC\u0A82)", "$1");
+            if (beforeLen9 != Value.Length)
+            {
+                Debug.Log("GujrathiConverter: Trimmed one space before 'િબં'.");
+            }
+        }
+        catch { }
+
         // Last: remove exactly one plain/NBSP space immediately before "િર" only
         try
         {
@@ -841,18 +894,6 @@ public class GujrathiConverter : Converter
             if (beforeLen8 != Value.Length)
             {
                 Debug.Log("GujrathiConverter: Trimmed one space before 'િધ'.");
-            }
-        }
-        catch { }
-
-         try
-        {
-            int beforeLen9 = Value.Length;
-            // "િ" (U+0ABF) + "બ" (U+0AAC) + "ં" (U+0A82)
-            Value = Regex.Replace(Value, "[\u0020\u00A0](\u0ABF\u0AAC\u0A82)", "$1");
-            if (beforeLen9 != Value.Length)
-            {
-                Debug.Log("GujrathiConverter: Trimmed one space before 'િબં'.");
             }
         }
         catch { }
